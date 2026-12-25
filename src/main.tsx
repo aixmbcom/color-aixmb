@@ -26,4 +26,8 @@ createRoot(container).render(
   </StrictMode>,
 )
 
+requestAnimationFrame(() => {
+  requestAnimationFrame(() => document.getElementById('app-loading')?.remove())
+})
+
 registerServiceWorker()

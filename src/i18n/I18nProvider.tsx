@@ -41,12 +41,12 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const dict = dictionaries[lang]
     document.documentElement.lang = HTML_LANG[lang]
-    setMeta('meta[name="description"]', dict.meta.description)
-    setMeta('meta[property="og:title"]', dict.meta.title)
-    setMeta('meta[property="og:description"]', dict.meta.description)
+    setMeta('meta[name="description"]', dict.meta.descriptions[pathname as keyof typeof dict.meta.descriptions] ?? dict.meta.description)
+    setMeta('meta[property="og:title"]', dict.titles[pathname as keyof typeof dict.titles] ?? dict.meta.title)
+    setMeta('meta[property="og:description"]', dict.meta.descriptions[pathname as keyof typeof dict.meta.descriptions] ?? dict.meta.description)
     setMeta('meta[property="og:locale"]', OG_LOCALE[lang])
-    setMeta('meta[name="twitter:title"]', dict.meta.title)
-    setMeta('meta[name="twitter:description"]', dict.meta.description)
+    setMeta('meta[name="twitter:title"]', dict.titles[pathname as keyof typeof dict.titles] ?? dict.meta.title)
+    setMeta('meta[name="twitter:description"]', dict.meta.descriptions[pathname as keyof typeof dict.meta.descriptions] ?? dict.meta.description)
     // 每个语言变体各自 self-canonical：非默认语言带 ?lang=xx，与 hreflang 交替链接一一对应
     const pageUrl = `${SITE.url}${pathname}${lang === 'en' ? '' : `?${LANG_QUERY_KEY}=${lang}`}`
     setMeta('meta[property="og:url"]', pageUrl)

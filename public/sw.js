@@ -1,4 +1,4 @@
-const CACHE = 'color-pallet-v1'
+const CACHE = 'color-pallet-v2'
 const CORE = ['/', '/manifest.webmanifest']
 
 self.addEventListener('install', (event) => {

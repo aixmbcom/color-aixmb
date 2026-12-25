@@ -4,7 +4,7 @@ export const SITE = {
   url: 'https://color.aixmb.cn',
   repoUrl: 'https://github.com/aixmbcom/color-aixmb',
   blogUrl: 'https://aixmb.com',
-  logoUrl: '/favicon.svg',
+  logoUrl: '/logo.svg',
 } as const
 
 export interface Creator {

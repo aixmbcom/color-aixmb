@@ -5,6 +5,13 @@ export const zh: Dict = {
   meta: {
     title: '在线配色工具 — 取色器·渐变色生成·配色方案·色值转换 | Color Pallet',
     description: '免费在线配色工具箱：取色器拾取颜色、一键生成配色方案与渐变色、HEX/RGB/HSL 色值互转、WCAG 对比度检测，无需注册，数据本地保存。',
+    descriptions: {
+      '/': '选任意颜色，一键复制 HEX、RGB、HSL 或 Tailwind 色值；色卡保存在浏览器本地，还能生成配色与渐变、检测对比度，免费免注册。',
+      '/gradients': '拖动色标、调整角度，复制可直接上线的线性、径向或锥形渐变 CSS。实时预览，浏览器本地运行，免注册不上传。',
+      '/palettes': '用一个主色生成互补、类似、三角色或单色配色方案，逐个复制 HEX 并保存在本地，免费免注册。',
+      '/contrast': '输入文字与背景色，立刻看到 WCAG 对比度比值和普通/大号文字的 AA、AAA 判定，不达标时给出改法。',
+      '/blog': '五种语言的实用配色教程：取色、HEX/RGB/HSL 转换、配色方案、CSS 渐变与 WCAG 对比度，每篇都能打开对应工具实操。',
+    },
   },
   nav: {
     '/': '探索器',
@@ -56,7 +63,7 @@ export const zh: Dict = {
     group: '语言',
   },
   footer: {
-    runsInBrowser: '完全在浏览器中运行：无需账号、无统计、无跟踪。',
+    runsInBrowser: '完全在浏览器中运行：无需账号，颜色数据保存在你的设备上。',
     tools: '工具',
     project: '项目',
     creators: '创作者',

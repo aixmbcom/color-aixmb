@@ -8,7 +8,7 @@
     <title>Free Color Picker, Palette & Gradient Generator | Color Pallet</title>
     <meta
       name="description"
-      content="Free online color tools: pick any color, generate color palettes and CSS gradients, convert HEX, RGB &amp; HSL, and check WCAG contrast. No sign-up needed."
+      content="Pick any color and copy HEX, RGB, HSL or Tailwind values in one click. Save swatches in your browser, build palettes and gradients, and check contrast — free, no account."
     />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
@@ -31,19 +31,21 @@
     <meta property="og:locale:alternate" content="ru_RU" />
     <meta property="og:locale:alternate" content="ja_JP" />
     <meta property="og:locale:alternate" content="ko_KR" />
-    <meta property="og:image" content="/favicon.svg" />
+    <meta property="og:image" content="https://color.aixmb.cn/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:title" content="Free Color Picker, Palette & Gradient Generator | Color Pallet" />
     <meta
       property="og:description"
-      content="Free online color tools: pick any color, generate color palettes and CSS gradients, convert HEX, RGB &amp; HSL, and check WCAG contrast. No sign-up needed."
+      content="Pick any color and copy HEX, RGB, HSL or Tailwind values in one click. Save swatches in your browser, build palettes and gradients, and check contrast — free, no account."
     />
 
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:image" content="/favicon.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://color.aixmb.cn/og.png" />
     <meta name="twitter:title" content="Free Color Picker, Palette & Gradient Generator | Color Pallet" />
     <meta
       name="twitter:description"
-      content="Free online color tools: pick any color, generate color palettes and CSS gradients, convert HEX, RGB &amp; HSL, and check WCAG contrast. No sign-up needed."
+      content="Pick any color and copy HEX, RGB, HSL or Tailwind values in one click. Save swatches in your browser, build palettes and gradients, and check contrast — free, no account."
     />
 
     <script type="application/ld+json">
@@ -57,14 +59,16 @@
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript",
         "inLanguage": ["en", "zh-CN", "ru", "ja", "ko"],
-        "description": "Free online color tools: pick any color, generate color palettes and CSS gradients, convert HEX, RGB &amp; HSL, and check WCAG contrast. No sign-up needed.",
+        "description": "Pick any color and copy HEX, RGB, HSL or Tailwind values in one click. Save swatches in your browser, build palettes and gradients, and check contrast — free, no account.",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
       }
     </script>
 
-    <link rel="icon" type="image/png" href="/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon.svg" />
-    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
 
     <script>
@@ -113,11 +117,19 @@
         } catch (e) {}
       })()
     </script>
+    <style>
+      #app-loading{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:#fafafa;animation:app-loading-failsafe .4s ease 6s forwards}
+      html.dark #app-loading{background:#0f0f11}
+      #app-loading img{width:56px;height:56px;border-radius:14px;animation:app-loading-pulse 1.1s ease-in-out infinite}
+      @keyframes app-loading-pulse{0%,100%{transform:scale(1);opacity:.75}50%{transform:scale(1.07);opacity:1}}
+      @keyframes app-loading-failsafe{to{opacity:0;visibility:hidden}}
+    </style>
   </head>
   <body>
     <script defer src="https://umami.aixmb.cn/script.js" data-website-id="600fe691-8234-4925-88ef-d33a264c0664"></script>
+    <div id="app-loading" aria-hidden="true"><img src="/logo.svg" alt="" width="56" height="56" /></div>
     <div id="root"></div>
-    <noscript>
+    <noscript><style>#app-loading{display:none}</style>
       Color Pallet needs JavaScript to run. Everything happens locally in your browser.
       Color Pallet 需要启用 JavaScript 才能运行，所有操作均在浏览器本地完成。
     </noscript>

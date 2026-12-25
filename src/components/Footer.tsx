@@ -12,10 +12,11 @@ const linkClass = 'text-[13px] text-muted-foreground transition-colors hover:tex
 export function Footer() {
   const { t } = useI18n()
   const projectLinks = [
-    { label: t.footer.sourceCode, href: SITE.blogUrl },
-    { label: t.footer.reportIssue, href: SITE.blogUrl },
-    { label: t.footer.contributing, href: SITE.blogUrl },
-    { label: t.footer.license, href: SITE.blogUrl },
+    { label: 'Kix Image Tools', href: 'https://image.kixtools.com/' },
+    { label: 'KixPS online photo editor', href: 'https://kixps.com/' },
+    { label: 'KixTools Photo', href: 'https://photo.kixtools.com/' },
+    { label: t.footer.sourceCode, href: SITE.repoUrl },
+    { label: 'AI星码博客', href: SITE.blogUrl },
   ]
 
   return (

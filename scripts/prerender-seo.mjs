@@ -18,7 +18,7 @@ const routes = [
     path: '/',
     title: 'Free Color Picker, Palette & Gradient Generator | Color Pallet',
     description:
-      'Free online color picker and color tools: pick any color, convert HEX, RGB and HSL, generate palettes and CSS gradients, and check WCAG contrast. No sign-up.',
+      'Pick any color and copy HEX, RGB, HSL or Tailwind values in one click. Save swatches in your browser, build palettes and gradients, and check contrast — free, no account.',
     h1: 'Free online color picker and color tools',
     body: `
 <p>Color Pallet is a free online color picker that runs entirely in your browser. Drag the saturation and lightness panel, move the hue slider, or type a value such as <code>#2563EB</code> and every format updates at once: HEX, RGB, HSL and alpha. That makes it a quick HEX to RGB converter, RGB to HEX converter and HSL converter in one place, with one-click copy for CSS, Tailwind and design tools.</p>
@@ -39,7 +39,7 @@ const routes = [
     path: '/gradients',
     title: 'CSS Gradient Generator — Linear, Radial & Conic | Color Pallet',
     description:
-      'Free CSS gradient generator: build linear, radial and conic gradients with editable color stops, preview live, and copy ready-to-paste CSS. No sign-up.',
+      'Drag color stops, set the angle, and copy production-ready CSS for linear, radial or conic gradients. Live preview, free in your browser, no account or upload.',
     h1: 'CSS gradient generator',
     body: `
 <p>Build a CSS gradient visually instead of guessing stop positions in code. Add, remove and drag color stops, switch between linear, radial and conic gradients, set the angle, and watch the preview update in real time. When it looks right, copy the generated <code>background</code> declaration and paste it straight into your stylesheet.</p>
@@ -59,7 +59,7 @@ const routes = [
     path: '/palettes',
     title: 'Color Palette Generator — Free Color Scheme Maker | Color Pallet',
     description:
-      'Free color palette generator: create complementary, analogous, triadic and monochromatic color schemes from one base color and copy HEX values. No sign-up.',
+      'Turn one brand color into complementary, analogous, triadic or monochromatic schemes. Copy every HEX value and save the palette locally — free, no account.',
     h1: 'Color palette generator',
     body: `
 <p>Start from one base color and generate a harmonious color palette in seconds. The generator applies classic color-wheel rules: complementary colors sit 180 degrees apart for strong contrast, analogous colors sit side by side for calm interfaces, triadic schemes space three colors 120 degrees apart, and monochromatic schemes vary lightness within a single hue for layered UI surfaces.</p>
@@ -79,7 +79,7 @@ const routes = [
     path: '/contrast',
     title: 'Color Contrast Checker — WCAG AA/AAA Test | Color Pallet',
     description:
-      'Free color contrast checker: enter text and background colors to get the WCAG contrast ratio and AA/AAA pass results for normal and large text.',
+      'Paste text and background colors to see the exact WCAG ratio and AA/AAA verdicts for normal and large text, with practical fixes when a pair fails.',
     h1: 'Color contrast checker',
     body: `
 <p>Check whether text is readable on its background before you ship a design. Enter a foreground (text) color and a background color and the checker computes the WCAG contrast ratio, from 1:1 for identical colors to 21:1 for black on white, using the standard relative-luminance formula.</p>
@@ -99,7 +99,7 @@ const routes = [
     path: '/blog',
     title: 'Color Blog — Palette Ideas, Gradients & Color Theory | Color Pallet',
     description:
-      'Color guides and tutorials: how to pick colors, build palettes, write CSS gradients, convert HEX/RGB/HSL and pass WCAG contrast, in five languages.',
+      'Practical color guides in five languages: picking colors, HEX/RGB/HSL conversion, palettes, CSS gradients and WCAG contrast, each linked to a free tool to try.',
     h1: 'Color blog: guides and tutorials',
     body: `
 <p>Short, practical guides that pair with the free tools on this site. Learn how to use an <a href="/blog/en/online-color-picker.html">online color picker</a>, convert between <a href="/blog/en/hex-rgb-hsl-converter.html">HEX, RGB and HSL</a>, generate a <a href="/blog/en/color-palette-generator.html">color palette</a>, write <a href="/blog/en/css-gradient-generator.html">CSS gradients</a>, and check <a href="/blog/en/contrast-checker-wcag.html">WCAG contrast</a> before publishing a design.</p>

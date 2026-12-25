@@ -5,6 +5,13 @@ export const en = {
     title: 'Free Color Picker, Palette & Gradient Generator | Color Pallet',
     description:
       'Free online color tools: pick any color, generate color palettes and CSS gradients, convert HEX, RGB & HSL, and check WCAG contrast. No sign-up needed.',
+    descriptions: {
+      '/': 'Pick any color and copy HEX, RGB, HSL or Tailwind values in one click. Save swatches in your browser, build palettes and gradients, and check contrast — free, no account.',
+      '/gradients': 'Drag color stops, set the angle, and copy production-ready CSS for linear, radial or conic gradients. Live preview, free in your browser, no account or upload.',
+      '/palettes': 'Turn one brand color into complementary, analogous, triadic or monochromatic schemes. Copy every HEX value and save the palette locally — free, no account.',
+      '/contrast': 'Paste text and background colors to see the exact WCAG ratio and AA/AAA verdicts for normal and large text, with practical fixes when a pair fails.',
+      '/blog': 'Practical color guides in five languages: picking colors, HEX/RGB/HSL conversion, palettes, CSS gradients and WCAG contrast, each linked to a free tool to try.',
+    },
   },
   nav: {
     '/': 'Explorer',
@@ -56,7 +63,7 @@ export const en = {
     group: 'Language',
   },
   footer: {
-    runsInBrowser: 'Runs in your browser. No accounts, no analytics, no tracking.',
+    runsInBrowser: 'Runs in your browser. No account, colors stay on your device.',
     tools: 'Tools',
     project: 'Project',
     creators: 'Creators',
