@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS 渐变生成器 — 在线制作线性/径向/锥形渐变代码 | Color Pallet</title>
+<meta name="description" content="免费 CSS 渐变生成器：在线调试线性、径向、锥形渐变，实时预览，调整色标，一键复制可直接使用的 CSS 代码。网页设计师的渐变制作工具。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CSS 渐变生成器 — 在线制作线性/径向/锥形渐变代码">
+<meta property="og:description" content="免费 CSS 渐变生成器：实时预览、色标可视化调整、一键复制 CSS 代码。">
+<link rel="canonical" href="https://color.aixmb.cn/blog/zh/css-gradient-generator.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/css-gradient-generator.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/css-gradient-generator.html">
+<link rel="alternate" hreflang="ru" href="https://color.aixmb.cn/blog/ru/css-gradient-generator.html">
+<link rel="alternate" hreflang="ja" href="https://color.aixmb.cn/blog/ja/css-gradient-generator.html">
+<link rel="alternate" hreflang="ko" href="https://color.aixmb.cn/blog/ko/css-gradient-generator.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/css-gradient-generator.html">
+<link rel="icon" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"CSS 渐变生成器 — 在线制作线性/径向/锥形渐变代码","description":"免费 CSS 渐变生成器：实时预览、一键复制代码。","inLanguage":"zh-CN","datePublished":"2026-10-11","mainEntityOfPage":"https://color.aixmb.cn/blog/zh/css-gradient-generator.html"}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Hiragino Sans','Noto Sans',sans-serif;line-height:1.9;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}header a:hover{color:#18181b}h1{font-size:1.6rem;line-height:1.35;margin:.75rem 0 .5rem}h2{font-size:1.2rem;margin:2rem 0 .6rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem;margin-bottom:.4rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a></header>
+<article>
+<h1>CSS 渐变生成器 — 在线制作线性、径向与锥形渐变</h1>
+<p class="meta">配色教程 · 2026 年 10 月更新 · 约 5 分钟阅读</p>
+<p>渐变是让界面立刻显得精致的最省力手段：头图横幅、按钮悬停、图表填充、背景光晕，都靠它。但手写 <code>linear-gradient()</code>——角度、色标、百分比——非常繁琐。用 <strong>CSS 渐变生成器</strong>可以实时看到效果，一键复制生产级代码。本文讲怎么用好它，以及让渐变显得专业的原理。</p>
+<h2>CSS 的三种渐变类型</h2>
+<ul>
+<li><strong>线性渐变</strong>：颜色沿一条直线混合。角度决定方向——<code>180deg</code> 从上到下，<code>90deg</code> 从左到右，<code>45deg</code> 走对角线。横幅和按钮的主力。</li>
+<li><strong>径向渐变</strong>：从中心点向外辐射，可以是正圆或椭圆。光晕、聚光、暗角效果的最佳选择；把中心移到角落还能做出流行的「极光」感。</li>
+<li><strong>锥形渐变</strong>：颜色绕圆心旋转扫过，像饼图。适合色轮、进度环和装饰性光芒。</li>
+</ul>
+<h2>色标：业余与专业的分水岭</h2>
+<p>色标是每个颜色在渐变中的位置。两个色标放在 0% 和 100%，就是普通的过渡；把它们靠近——比如 0% 和 60%——第二个颜色会更早接管，画面更有力量。在大面积渐变里加一个同色系中间色标（50% 处），还能有效消除色带。</p>
+<p>用<a href="/gradients">可视化渐变工具</a>时，你直接在色标条上拖动，预览实时更新，最后输出干净的 CSS：</p>
+<p><code>background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);</code></p>
+<h2>让渐变好看的设计规则</h2>
+<ol>
+<li><strong>背景渐变保持同色系</strong>——比如靛蓝到紫罗兰。跨色相（蓝到橙）会显得吵，除非你就要夸张效果。</li>
+<li><strong>盯紧对比度。</strong>渐变上的文字需要 4.5:1 的 WCAG 对比度。用<a href="/contrast">对比度检查工具</a>检验渐变最深和最浅的位置，不能只看中间。</li>
+<li><strong>用中间色标柔化。</strong>大面积渐变在部分屏幕上会出现色带，加一个过渡色标就能遮住。</li>
+<li><strong>方向配合版式。</strong>对角线渐变有动感，垂直渐变更安静；按钮通常适合轻微的上亮下暗。</li>
+<li><strong>动画克制。</strong>如果要动渐变位置，时长要长、幅度要小，并尊重系统的「减少动态效果」设置。</li>
+</ol>
+<h2>常见场景与现成配方</h2>
+<ul>
+<li><strong>头图背景</strong>：<code>linear-gradient(180deg, #0f172a, #1e293b)</code>——深石板色渐变，白字可读。</li>
+<li><strong>主按钮</strong>：<code>linear-gradient(180deg, #3b82f6, #2563eb)</code>——5% 的亮度差带来立体感。</li>
+<li><strong>卡片光晕</strong>：<code>radial-gradient(circle at 30% 20%, #6366f133, transparent 60%)</code>——纯色背景上的角落极光。</li>
+<li><strong>进度环</strong>：<code>conic-gradient(#22c55e 0 70%, #e4e4e7 0)</code>——一行代码画出 70% 的圆环。</li>
+</ul>
+<p>这些都可以在免费的 <a href="/gradients">CSS 渐变生成器</a>里交互生成——可视化设置色标，选择 hex 或 rgb 输出，一键复制。</p>
+<div class="cta">
+<h2>马上做一个渐变</h2>
+<p>实时预览、不限色标、线性/径向/锥形全覆盖，每次修改都能拿到干净 CSS。免费，纯浏览器运行。</p>
+<a class="btn" href="/gradients">打开渐变生成器</a>
+<a class="btn alt" href="/palettes">先配一个色板</a>
+</div>
+<h2>常见问题</h2>
+<p><strong>渐变影响性能吗？</strong>静态渐变开销很低，由合成器直接渲染；用 background-position 做动画会触发重绘，优先用 transform/opacity。</p>
+<p><strong>色标位置用什么单位？</strong>百分比最通用；元素高度固定时像素也可以。</p>
+<p><strong>为什么 Safari 里渐变不一样？</strong>极老的浏览器需要 -webkit- 前缀，个别插值算法有差异。现代 Safari 全面支持无前缀写法。</p>
+<p>从配色开始：<a href="/palettes">先生成配色</a>，再<a href="/gradients">做成渐变</a>，最后在<a href="/">取色器</a>里微调每个色阶。</p>
+</article>
+<footer>© 2026 Color Pallet — 免费的浏览器颜色工具：<a href="/">取色器</a>、<a href="/gradients">渐变</a>、<a href="/palettes">配色</a>、<a href="/contrast">对比度</a>。</footer>
+</body>
+</html>

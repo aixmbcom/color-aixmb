@@ -1,0 +1,8 @@
+# Color Pallet 颜色工具
+> 免费在线颜色选择器、取色器、配色方案与渐变色生成工具，支持 HEX/RGB/HSL 色值转换和 WCAG 对比度检测，免注册，浏览器本地运行。
+- 首页/取色器: https://color.aixmb.cn/
+- CSS 渐变色生成器: https://color.aixmb.cn/gradients
+- 配色方案生成器: https://color.aixmb.cn/palettes
+- 颜色对比度检测: https://color.aixmb.cn/contrast
+- 配色博客: https://color.aixmb.cn/blog
+- 站点地图: https://color.aixmb.cn/sitemap.xml

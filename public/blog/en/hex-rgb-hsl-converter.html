@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HEX to RGB & HSL Converter — Convert Any Color Code Online | Color Pallet</title>
+<meta name="description" content="Convert HEX to RGB, RGB to HSL, and every color code combination online — instantly, accurately, free. Includes CSS alpha/opacity syntax and a live preview of every color.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HEX to RGB & HSL Converter — Convert Any Color Code Online">
+<meta property="og:description" content="Convert HEX, RGB, and HSL color codes online instantly — with CSS alpha syntax and live preview. Free converter tool.">
+<link rel="canonical" href="https://color.aixmb.cn/blog/en/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="ru" href="https://color.aixmb.cn/blog/ru/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="ja" href="https://color.aixmb.cn/blog/ja/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="ko" href="https://color.aixmb.cn/blog/ko/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/hex-rgb-hsl-converter.html">
+<link rel="icon" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"HEX to RGB & HSL Converter — Convert Any Color Code Online","description":"Convert HEX, RGB, and HSL color codes online instantly, free.","inLanguage":"en","datePublished":"2026-10-11","mainEntityOfPage":"https://color.aixmb.cn/blog/en/hex-rgb-hsl-converter.html"}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei','Hiragino Sans','Noto Sans',sans-serif;line-height:1.75;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}header a:hover{color:#18181b}h1{font-size:1.7rem;line-height:1.3;margin:.75rem 0 .5rem}h2{font-size:1.25rem;margin:2rem 0 .6rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a></header>
+<article>
+<h1>HEX to RGB &amp; HSL Converter — Convert Any Color Code Online</h1>
+<p class="meta">Color Guides · Updated October 2026 · 4 min read</p>
+<p>Every design ecosystem has its favorite color format: CSS designers live in HEX, game engines want RGB floats, and design systems increasingly standardize on HSL for scalable shades. When tools disagree, you need a <strong>color code converter</strong> that is instant and precise. This guide explains how the conversions work, where manual math goes wrong, and how to convert with live preview.</p>
+<h2>How HEX, RGB, and HSL relate</h2>
+<ul>
+<li><strong>HEX</strong> packs RGB into six hex digits: <code>#3B82F6</code> means R=59, G=130, B=246. Shorthand <code>#38F</code> expands each digit doubled.</li>
+<li><strong>RGB</strong> is the same trio as decimals from 0–255, optionally plus alpha: <code>rgb(59 130 246 / 0.5)</code>.</li>
+<li><strong>HSL</strong> re-expresses the same color as hue (0–360°), saturation (0–100%), lightness (0–100%): <code>hsl(217 91% 60%)</code>.</li>
+</ul>
+<p>All three describe identical colors — conversion is pure math. HEX→RGB is a digit-pair per channel; RGB→HSL converts to cylindrical coordinates. Doing it by hand works but is slow and error-prone; a <a href="/">HEX to RGB converter</a> with a live preview removes both problems at once.</p>
+<h2>The three mistakes manual conversion always makes</h2>
+<ol>
+<li><strong>Rounding drift.</strong> Rounding HSL lightness to whole numbers shifts the rendered color slightly. Keep one decimal where needed.</li>
+<li><strong>Forgetting alpha.</strong> 8-digit HEX (<code>#3B82F680</code>) exists — the last pair is opacity. Most people forget it exists and get surprise-transparency.</li>
+<li><strong>Mixing formats mid-project.</strong> A stylesheet with three formats is unmaintainable. Pick one canonical format and convert everything else into it.</li>
+</ol>
+<h2>Why HSL is the format for design systems</h2>
+<p>When your tokens are HSL, generating a 50–950 gray scale is mechanical: fix hue and saturation, step lightness. Hover states become “lightness minus 5%”, borders “saturation minus 20%”. Convert your brand HEX into HSL once with a <a href="/">free color converter</a> and the entire scale falls out of it.</p>
+<h2>Quick reference: common conversions</h2>
+<ul>
+<li>Black: <code>#000000</code> = <code>rgb(0 0 0)</code> = <code>hsl(0 0% 0%)</code></li>
+<li>White: <code>#FFFFFF</code> = <code>rgb(255 255 255)</code> = <code>hsl(0 0% 100%)</code></li>
+<li>Tailwind blue-500: <code>#3B82F6</code> = <code>rgb(59 130 246)</code> = <code>hsl(217 91% 60%)</code></li>
+<li>Tailwind red-500: <code>#EF4444</code> = <code>rgb(239 68 68)</code> = <code>hsl(0 84% 60%)</code></li>
+<li>Tailwind green-500: <code>#22C55E</code> = <code>rgb(34 197 94)</code> = <code>hsl(142 71% 45%)</code></li>
+</ul>
+<div class="cta">
+<h2>Convert any color now</h2>
+<p>Type or paste any code — HEX, RGB, or HSL — and get all formats with live preview and one-click copy. Free, in five languages.</p>
+<a class="btn" href="/">Open Color Converter</a>
+<a class="btn alt" href="/palettes">Turn It Into a Palette</a>
+</div>
+<h2>FAQ</h2>
+<p><strong>Are HEX and RGB exactly equivalent?</strong> Yes — both are sRGB channels; HEX is just base-16 notation. No color information is lost converting between them.</p>
+<p><strong>What about CMYK?</strong> CMYK is a print space with device-dependent mapping. Online converters approximate it; for print, always get a proof from your printer.</p>
+<p><strong>Does case matter in HEX?</strong> No, <code>#3b82f6</code> and <code>#3B82F6</code> are identical — but pick one for consistency in your codebase.</p>
+<p>Convert, preview, copy — <a href="/">try the free online color converter</a> now.</p>
+</article>
+<footer>© 2026 Color Pallet — free browser tools for colors: <a href="/">picker</a>, <a href="/gradients">gradients</a>, <a href="/palettes">palettes</a>, <a href="/contrast">contrast</a>.</footer>
+</body>
+</html>

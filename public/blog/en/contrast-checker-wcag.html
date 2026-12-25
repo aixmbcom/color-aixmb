@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WCAG Contrast Checker — Test Color Accessibility (AA & AAA) | Color Pallet</title>
+<meta name="description" content="Check text and background color contrast against WCAG 2.1 AA and AAA rules online. Free contrast checker with ratio calculation and instant suggestions for accessible alternatives.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="WCAG Contrast Checker — Test Color Accessibility (AA & AAA)">
+<meta property="og:description" content="Check text/background contrast against WCAG AA and AAA online. Free contrast checker with accessible suggestions.">
+<link rel="canonical" href="https://color.aixmb.cn/blog/en/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="ru" href="https://color.aixmb.cn/blog/ru/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="ja" href="https://color.aixmb.cn/blog/ja/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="ko" href="https://color.aixmb.cn/blog/ko/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/contrast-checker-wcag.html">
+<link rel="icon" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"WCAG Contrast Checker — Test Color Accessibility (AA & AAA)","description":"Check text/background contrast against WCAG AA and AAA online, free.","inLanguage":"en","datePublished":"2026-10-11","mainEntityOfPage":"https://color.aixmb.cn/blog/en/contrast-checker-wcag.html"}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei','Hiragino Sans','Noto Sans',sans-serif;line-height:1.75;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}header a:hover{color:#18181b}h1{font-size:1.7rem;line-height:1.3;margin:.75rem 0 .5rem}h2{font-size:1.25rem;margin:2rem 0 .6rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a></header>
+<article>
+<h1>WCAG Contrast Checker — Test Color Accessibility for AA &amp; AAA</h1>
+<p class="meta">Color Guides · Updated October 2026 · 5 min read</p>
+<p>Roughly one in twelve men has some form of color vision deficiency, and millions more read on dim screens, in sunlight, or at arm's length. Text that “looks fine” on your monitor can be unreadable for them. A <strong>contrast checker</strong> turns guesswork into a number, and that number — the contrast ratio — is what the <strong>WCAG</strong> accessibility standard is built on. Here is how to read it and how to pass every check.</p>
+<h2>What the WCAG contrast ratios actually require</h2>
+<p>WCAG 2.1 sets minimum contrast between text and its background:</p>
+<ul>
+<li><strong>AA (the legal baseline in many jurisdictions):</strong> 4.5:1 for normal text, 3:1 for large text — defined as 18.66px bold or 24px regular and above.</li>
+<li><strong>AAA (enhanced):</strong> 7:1 for normal text, 4.5:1 for large text. Required by some government and healthcare standards.</li>
+<li><strong>Non-text UI:</strong> icons, input borders, and focus indicators need 3:1 against adjacent colors under WCAG 2.1 SC 1.4.11.</li>
+</ul>
+<p>The ratio ranges from 1:1 (identical colors) to 21:1 (black on white). A <a href="/contrast">contrast checker online</a> computes it instantly from any two colors and shows pass/fail for both levels.</p>
+<h2>Why gray-on-white fails so often</h2>
+<p>Light gray text is the most common accessibility failure on the web. A mid-gray like <code>#9ca3af</code> on white is only 2.5:1 — it fails even the large-text threshold. Darken it to <code>#6b7280</code> and you reach 4.8:1, passing AA. The lesson: when a check fails, adjust <strong>lightness first</strong> — hue rarely needs to change to fix contrast.</p>
+<p>Good tools show this directly: the best <a href="/contrast">color contrast checker</a> suggests the nearest passing color you can apply with one click.</p>
+<h2>A workflow that keeps you compliant</h2>
+<ol>
+<li>Pick your brand colors with a <a href="/">color picker</a>.</li>
+<li>Test every text/background pair in the contrast checker — body text, muted text, buttons, links on both light and dark themes.</li>
+<li>If something fails, nudge lightness until it passes and save the corrected value.</li>
+<li>Record the passing pairs in your design system so nobody reintroduces the failure next sprint.</li>
+</ol>
+<div class="cta">
+<h2>Check your colors now</h2>
+<p>Instant WCAG AA/AAA verdicts, nearest passing-color suggestions, dark and light theme testing. Free, no signup.</p>
+<a class="btn" href="/contrast">Open Contrast Checker</a>
+<a class="btn alt" href="/palettes">Build an Accessible Palette</a>
+</div>
+<h2>FAQ</h2>
+<p><strong>Does 4.5:1 apply to buttons?</strong> Button labels are text, so yes. The button's border or fill also needs 3:1 against the page background to be distinguishable as a control.</p>
+<p><strong>Is white text on a brand color OK?</strong> It depends on the brand color's lightness. White on medium blue often passes; white on yellow almost never does. Always measure rather than assume.</p>
+<p><strong>Do disabled inputs need to pass?</strong> WCAG exempts inactive components, but low-contrast disabled states frustrate many users — keep them as readable as practical.</p>
+<p>Measure, fix, and document — <a href="/contrast">open the free contrast checker</a> and make every text pair pass today.</p>
+</article>
+<footer>© 2026 Color Pallet — free browser tools for colors: <a href="/">picker</a>, <a href="/gradients">gradients</a>, <a href="/palettes">palettes</a>, <a href="/contrast">contrast</a>.</footer>
+</body>
+</html>

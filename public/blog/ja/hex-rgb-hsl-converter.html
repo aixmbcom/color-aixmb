@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HEX・RGB・HSL 変換 — カラーコード変換ツール（無料オンライン）| Color Pallet</title>
+<meta name="description" content="無料オンラインカラーコード変換：HEX から RGB、RGB から HSL など全組み合わせを即座に正確に変換。CSS アルファ記法とリアルタイムプレビュー対応。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HEX・RGB・HSL 変換 — カラーコード変換ツール（無料オンライン）">
+<meta property="og:description" content="HEX・RGB・HSL を即時変換。アルファ記法とプレビュー付き、無料。">
+<link rel="canonical" href="https://color.aixmb.cn/blog/ja/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="ru" href="https://color.aixmb.cn/blog/ru/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="ja" href="https://color.aixmb.cn/blog/ja/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="ko" href="https://color.aixmb.cn/blog/ko/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/hex-rgb-hsl-converter.html">
+<link rel="icon" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"HEX・RGB・HSL 変換 — カラーコード変換ツール","description":"カラーコードを無料でオンライン変換。","inLanguage":"ja","datePublished":"2026-10-11","mainEntityOfPage":"https://color.aixmb.cn/blog/ja/hex-rgb-hsl-converter.html"}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',sans-serif;line-height:2;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}header a:hover{color:#18181b}h1{font-size:1.5rem;line-height:1.4;margin:.75rem 0 .5rem}h2{font-size:1.15rem;margin:2rem 0 .6rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem;margin-bottom:.4rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a></header>
+<article>
+<h1>HEX・RGB・HSL 変換 — カラーコード変換ツール（無料オンライン）</h1>
+<p class="meta">カラー講座 · 2026年10月更新 · 約4分で読めます</p>
+<p>エコシステムごとに好みのカラーフォーマットがあります。CSS は HEX、ゲームエンジンは RGB フロート、デザインシステムはスケーラブルな濃淡のために HSL を標準化しつつある。ツール間で形式が噛み合わないとき、<strong>即座に正確な</strong>カラーコードコンバーターが必要です。変換の仕組み、手計算が間違えやすいポイント、プレビュー付き変換の方法を解説します。</p>
+<h2>HEX・RGB・HSL の関係</h2>
+<ul>
+<li><strong>HEX</strong> は RGB を6桁の16進数に詰めたもの：<code>#3B82F6</code> は R=59、G=130、B=246。省略形 <code>#38F</code> は各桁を2重に展開。</li>
+<li><strong>RGB</strong> は同じ3チャネルの 0〜255 十進表記。必要ならアルファを追加：<code>rgb(59 130 246 / 0.5)</code>。</li>
+<li><strong>HSL</strong> は同じ色を色相（0〜360°）・彩度・明度（0〜100%）で表現：<code>hsl(217 91% 60%)</code>。</li>
+</ul>
+<p>3形式は同一の色を記述します——変換は純粋な数学です。HEX→RGB はチャネルごとの2桁分解、RGB→HSL は円筒座標への変換。手計算も可能ですが遅く、ミスも起きます。プレビュー付きの <a href="/">HEX to RGB コンバーター</a>なら両方の問題が一度に消えます。</p>
+<h2>手計算が必ず踏む3つのミス</h2>
+<ol>
+<li><strong>丸めのずれ。</strong>HSL の明度を整数に丸めると、描画色がわずかにズレます。必要なら小数1桁を保持。</li>
+<li><strong>アルファ忘れ。</strong>8桁 HEX（<code>#3B82F680</code>）は存在し、最後のペアが不透明度です。その存在を知らないと「なぜか半透明」になります。</li>
+<li><strong>プロジェクト内の形式混在。</strong>1つのスタイルシートに3形式はメンテ不能。正規形式を1つ決め、他はすべて変換して揃えます。</li>
+</ol>
+<h2>デザインシステムが HSL を選ぶ理由</h2>
+<p>トークンが HSL なら、50〜950 のグレースケール生成は機械的です。色相と彩度を固定し、明度だけ階段状に動かす。ホバーは「明度マイナス5%」、枠線は「彩度マイナス20%」。ブランド HEX を<a href="/">無料コンバーター</a>で一度 HSL に変換すれば、スケール全体がそこから生まれます。</p>
+<h2>早見表：よく使う色</h2>
+<ul>
+<li>黒：<code>#000000</code> = <code>rgb(0 0 0)</code> = <code>hsl(0 0% 0%)</code></li>
+<li>白：<code>#FFFFFF</code> = <code>rgb(255 255 255)</code> = <code>hsl(0 0% 100%)</code></li>
+<li>Tailwind blue-500：<code>#3B82F6</code> = <code>rgb(59 130 246)</code> = <code>hsl(217 91% 60%)</code></li>
+<li>Tailwind red-500：<code>#EF4444</code> = <code>rgb(239 68 68)</code> = <code>hsl(0 84% 60%)</code></li>
+<li>Tailwind green-500：<code>#22C55E</code> = <code>rgb(34 197 94)</code> = <code>hsl(142 71% 45%)</code></li>
+</ul>
+<div class="cta">
+<h2>今すぐ色を変換</h2>
+<p>任意のコードを入力・貼り付け——HEX・RGB・HSL——全形式をプレビュー付きでワンクリックコピー。無料、5言語対応。</p>
+<a class="btn" href="/">カラーコンバーターを開く</a>
+<a class="btn alt" href="/palettes">パレットに展開する</a>
+</div>
+<h2>よくある質問</h2>
+<p><strong>HEX と RGB は完全に等価？</strong>はい——どちらも sRGB チャネルで、HEX は16進表記というだけ。変換で色情報は失われません。</p>
+<p><strong>CMYK は？</strong>CMYK はデバイス依存の印刷色空間です。オンライン変換は近似値。印刷では必ず色校正を。</p>
+<p><strong>HEX の大文字小文字は？</strong>同じです。<code>#3b82f6</code> と <code>#3B82F6</code> は同一——ただしコードベースでは統一を。</p>
+<p>変換、プレビュー、コピー——<a href="/">無料オンラインカラーコンバーター</a>を試してみてください。</p>
+</article>
+<footer>© 2026 Color Pallet — ブラウザで使える無料カラーツール：<a href="/">ピッカー</a>、<a href="/gradients">グラデーション</a>、<a href="/palettes">パレット</a>、<a href="/contrast">コントラスト</a>。</footer>
+</body>
+</html>

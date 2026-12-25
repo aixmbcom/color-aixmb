@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Генератор CSS градиентов — линейные, радиальные и конические онлайн | Color Pallet</title>
+<meta name="description" content="Бесплатный генератор CSS градиентов онлайн: линейные, радиальные и конические градиенты с живым предпросмотром, настройкой стопов и копированием готового CSS одним кликом.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Генератор CSS градиентов — линейные, радиальные и конические">
+<meta property="og:description" content="Создавайте CSS градиенты с живым предпросмотром и копированием кода. Бесплатно.">
+<link rel="canonical" href="https://color.aixmb.cn/blog/ru/css-gradient-generator.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/css-gradient-generator.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/css-gradient-generator.html">
+<link rel="alternate" hreflang="ru" href="https://color.aixmb.cn/blog/ru/css-gradient-generator.html">
+<link rel="alternate" hreflang="ja" href="https://color.aixmb.cn/blog/ja/css-gradient-generator.html">
+<link rel="alternate" hreflang="ko" href="https://color.aixmb.cn/blog/ko/css-gradient-generator.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/css-gradient-generator.html">
+<link rel="icon" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Генератор CSS градиентов — линейные, радиальные и конические","description":"Создавайте CSS градиенты онлайн, бесплатно.","inLanguage":"ru","datePublished":"2026-10-11","mainEntityOfPage":"https://color.aixmb.cn/blog/ru/css-gradient-generator.html"}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans',sans-serif;line-height:1.8;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}header a:hover{color:#18181b}h1{font-size:1.6rem;line-height:1.35;margin:.75rem 0 .5rem}h2{font-size:1.2rem;margin:2rem 0 .6rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem;margin-bottom:.4rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a></header>
+<article>
+<h1>Генератор CSS градиентов — линейные, радиальные и конические онлайн</h1>
+<p class="meta">Руководства · Обновлено в октябре 2026 · 5 мин чтения</p>
+<p>Градиенты — самый дешёвый способ сделать интерфейс «дороже»: hero-баннер, hover кнопки, заливка графика, фоновое свечение. Но писать <code>linear-gradient()</code> вручную — с углами, стопами и процентами — утомительно. <strong>Генератор CSS градиентов</strong> показывает результат вживую и отдаёт готовый код одним кликом. Разберём, как пользоваться им и какая теория делает градиенты профессиональными.</p>
+<h2>Три типа градиентов в CSS</h2>
+<ul>
+<li><strong>Линейные</strong> смешивают цвета вдоль прямой. Угол задаёт направление: <code>180deg</code> — сверху вниз, <code>90deg</code> — слева направо, <code>45deg</code> — по диагонали. Рабочая лошадка для баннеров и кнопок.</li>
+<li><strong>Радиальные</strong> расходятся из центра, кругом или эллипсом. Идеальны для свечений, прожекторов и мягких виньеток; сместите центр в угол — получите модный «аврора»-эффект.</li>
+<li><strong>Конические</strong> об sweep цвета по кругу, как круговая диаграмма. Подходят для цветовых колёс, прогресс-колец и декоративных лучей.</li>
+</ul>
+<h2>Цветовые стопы: разница между «норм» и «профи»</h2>
+<p>Стопы — это позиции каждого цвета на градиенте. Два стопа на 0% и 100% дают обычное смешение. Сдвиньте их ближе — 0% и 60% — и второй цвет вступит раньше, добавив характера. Средний стоп близкого оттенка на 50% убирает полосатость на больших поверхностях.</p>
+<p>В <a href="/gradients">визуальном редакторе градиентов</a> вы тянете стопы мышью вместо правки чисел, а предпросмотр обновляется мгновенно. Когда результат устраивает — забирайте чистый CSS:</p>
+<p><code>background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);</code></p>
+<h2>Правила красивых градиентов</h2>
+<ol>
+<li><strong>Держитесь одного тона</strong> для фонов — например, индиго к фиолетовому. Скачки тона (синий → оранжевый) звучат громко, если это не осознанный приём.</li>
+<li><strong>Следите за контрастом.</strong> Текст на градиенте требует 4.5:1 по WCAG. Проверяйте самые тёмные и самые светлые зоны <a href="/contrast">проверкой контраста</a>, а не только середину.</li>
+<li><strong>Смягчайте промежуточным стопом.</strong> Большие градиенты могут полосить — третий стоп промежуточного цвета это скрывает.</li>
+<li><strong>Направление под задачи.</strong> Диагональные градиенты динамичны, вертикальные спокойны; кнопкам идёт лёгкий сдвиг сверху вниз.</li>
+<li><strong>Анимируйте деликатно.</strong> Длинные плавные циклы и уважение к <code>prefers-reduced-motion</code>.</li>
+</ol>
+<h2>Готовые рецепты</h2>
+<ul>
+<li><strong>Hero-фон:</strong> <code>linear-gradient(180deg, #0f172a, #1e293b)</code> — тёмная шифера, белый текст читается.</li>
+<li><strong>Основная кнопка:</strong> <code>linear-gradient(180deg, #3b82f6, #2563eb)</code> — падение светлоты на 5% даёт тактильную глубину.</li>
+<li><strong>Свечение карточки:</strong> <code>radial-gradient(circle at 30% 20%, #6366f133, transparent 60%)</code> — угловая «аврора» поверх ровного фона.</li>
+<li><strong>Кольцо прогресса:</strong> <code>conic-gradient(#22c55e 0 70%, #e4e4e7 0)</code> — кольцо на 70% одной строкой.</li>
+</ul>
+<p>Каждый из них можно собрать интерактивно в бесплатном <a href="/gradients">генераторе CSS градиентов</a> — стопы мышью, вывод в hex или rgb, копирование одним кликом.</p>
+<div class="cta">
+<h2>Соберите градиент сейчас</h2>
+<p>Живой предпросмотр, неограниченные стопы, linear / radial / conic — и чистый CSS на каждое изменение. Бесплатно, в браузере.</p>
+<a class="btn" href="/gradients">Открыть генератор градиентов</a>
+<a class="btn alt" href="/palettes">Сначала собрать палитру</a>
+</div>
+<h2>Частые вопросы</h2>
+<p><strong>Градиенты вредят производительности?</strong> Статичные — нет, их отрисовывает композитор. Анимация background-position вызывает repaint; предпочтите transform/opacity.</p>
+<p><strong>Какие единицы для стопов?</strong> Проценты — самые универсальные. Пиксели уместны при фиксированной высоте элемента.</p>
+<p><strong>Почему в Safari иначе?</strong> Очень старым браузерам нужен префикс -webkit-, кое-где отличается интерполяция. Современный Safari поддерживает синтаксис без префиксов.</p>
+<p>Начните с палитры: <a href="/palettes">подберите цвета</a>, затем <a href="/gradients">превратите их в градиент</a>, и <a href="/">дотяните оттенки в пипетке</a>.</p>
+</article>
+<footer>© 2026 Color Pallet — бесплатные инструменты для цвета: <a href="/">пипетка</a>, <a href="/gradients">градиенты</a>, <a href="/palettes">палитры</a>, <a href="/contrast">контраст</a>.</footer>
+</body>
+</html>

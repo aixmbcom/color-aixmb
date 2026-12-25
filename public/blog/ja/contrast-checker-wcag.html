@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コントラストチェッカー — WCAG アクセシビリティ(AA/AAA)をオンライン検証 | Color Pallet</title>
+<meta name="description" content="無料の WCAG コントラストチェッカー：文字と背景色が AA・AAA 基準を満たすかオンライン判定、コントラスト比を自動計算し、最寄りの合格色を提案します。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="コントラストチェッカー — WCAG アクセシビリティ(AA/AAA)をオンライン検証">
+<meta property="og:description" content="WCAG AA/AAA 判定、コントラスト比計算、合格色の提案。無料。">
+<link rel="canonical" href="https://color.aixmb.cn/blog/ja/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="ru" href="https://color.aixmb.cn/blog/ru/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="ja" href="https://color.aixmb.cn/blog/ja/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="ko" href="https://color.aixmb.cn/blog/ko/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/contrast-checker-wcag.html">
+<link rel="icon" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"コントラストチェッカー — WCAG アクセシビリティ(AA/AAA)をオンライン検証","description":"WCAG AA/AAA を無料でオンライン判定。","inLanguage":"ja","datePublished":"2026-10-11","mainEntityOfPage":"https://color.aixmb.cn/blog/ja/contrast-checker-wcag.html"}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',sans-serif;line-height:2;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}header a:hover{color:#18181b}h1{font-size:1.5rem;line-height:1.4;margin:.75rem 0 .5rem}h2{font-size:1.15rem;margin:2rem 0 .6rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem;margin-bottom:.4rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a></header>
+<article>
+<h1>コントラストチェッカー — WCAG アクセシビリティ(AA/AAA)をオンライン検証</h1>
+<p class="meta">カラー講座 · 2026年10月更新 · 約5分で読めます</p>
+<p>男性の約12人に1人は色覚特性を持ち、さらに多くの人が暗い画面、直射日光、遠距離で読んでいます。あなたのモニターで「問題なさそう」な文字が、彼らには読めないかもしれない。<strong>コントラストチェッカー</strong>は感覚を数値に変え、その数値こそがアクセシビリティ標準 <strong>WCAG</strong> の土台です。</p>
+<h2>WCAG のコントラスト比は何を求めているのか</h2>
+<p>WCAG 2.1 は文字と背景の最低コントラストを定めています：</p>
+<ul>
+<li><strong>AA（多くの法規の基準線）：</strong>通常テキスト 4.5:1、大きなテキスト 3:1——18.66px の太字または 24px 以上の通常サイズ。</li>
+<li><strong>AAA（拡張）：</strong>通常テキスト 7:1、大きなテキスト 4.5:1。一部の政府・医療標準で必須。</li>
+<li><strong>非テキスト UI：</strong>アイコン、入力枠、フォーカス指標は隣接色に対し 3:1（WCAG 2.1 SC 1.4.11）。</li>
+</ul>
+<p>比率は 1:1（同色）から 21:1（白地に黒）まで。<a href="/contrast">オンラインコントラストチェッカー</a>なら任意の2色から即時計算し、両レベルの合否を表示します。</p>
+<h2>「グレー文字×白背景」が落ちやすい理由</h2>
+<p>明るいグレーの文字は Web で最多のアクセシビリティ失敗です。中間グレー <code>#9ca3af</code> を白地に置くと 2.5:1——大きなテキストの基準すら落第。<code>#6b7280</code> まで暗くすれば 4.8:1 で AA 合格。教訓：落ちたらまず<strong>明度</strong>を動かす——コントラストを救うのはほぼいつも明度です。</p>
+<p>良いツールはこれを直接示します。最高の<a href="/contrast">コントラストチェッカー</a>は、ワンクリックで適用できる最寄りの合格色を提案します。</p>
+<h2>準拠を続けるワークフロー</h2>
+<ol>
+<li><a href="/">カラーピッカー</a>でブランドカラーを決める；</li>
+<li>すべての文字/背景ペアを検査——本文、控えめ文字、ボタン、リンク、ライトとダーク両テーマ；</li>
+<li>落ちたら明度を微調整して合格させ、修正値を保存；</li>
+<li>合格ペアをデザインシステムに記録し、次スプリントで再発させない。</li>
+</ol>
+<div class="cta">
+<h2>今すぐ色をチェック</h2>
+<p>WCAG AA/AAA 即日判定、最寄り合格色の提案、ライト/ダーク両対応。無料・登録不要。</p>
+<a class="btn" href="/contrast">コントラストチェッカーを開く</a>
+<a class="btn alt" href="/palettes">アクセシブルなパレットを作る</a>
+</div>
+<h2>よくある質問</h2>
+<p><strong>ボタンにも 4.5:1 が適用されますか？</strong>ボタンのラベルはテキストなので、はい。ボタンの枠や塗りもページ背景に対し 3:1 が必要で、コントロールとして識別できるようにします。</p>
+<p><strong>ブランドカラーに白文字は OK？</strong>ブランドカラーの明度次第です。中間的な青なら白文字が合格することが多い；黄色ではほぼ不可能。想定せず必ず測定を。</p>
+<p><strong>無効化された入力欄は？</strong>WCAG は非アクティブ要素を免除しますが、低コントラストの disabled は多くのユーザーを混乱させます——可能な限り読みやすく。</p>
+<p>測って、直して、記録する——<a href="/contrast">無料コントラストチェッカー</a>を開いて、すべてのペアを今日合格させましょう。</p>
+</article>
+<footer>© 2026 Color Pallet — ブラウザで使える無料カラーツール：<a href="/">ピッカー</a>、<a href="/gradients">グラデーション</a>、<a href="/palettes">パレット</a>、<a href="/contrast">コントラスト</a>。</footer>
+</body>
+</html>

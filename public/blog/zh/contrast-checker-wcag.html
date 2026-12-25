@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对比度检测 — WCAG 无障碍配色检查工具（AA/AAA）| Color Pallet</title>
+<meta name="description" content="免费 WCAG 对比度检测工具：在线检验文字与背景颜色是否满足 AA、AAA 无障碍标准，自动计算对比度比值，并给出最近的可达标替代色。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="对比度检测 — WCAG 无障碍配色检查工具（AA/AAA）">
+<meta property="og:description" content="免费 WCAG 对比度检测：AA/AAA 判定、比值计算、最近达标色建议。">
+<link rel="canonical" href="https://color.aixmb.cn/blog/zh/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="ru" href="https://color.aixmb.cn/blog/ru/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="ja" href="https://color.aixmb.cn/blog/ja/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="ko" href="https://color.aixmb.cn/blog/ko/contrast-checker-wcag.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/contrast-checker-wcag.html">
+<link rel="icon" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"对比度检测 — WCAG 无障碍配色检查工具（AA/AAA）","description":"免费 WCAG 对比度检测：AA/AAA 判定与达标色建议。","inLanguage":"zh-CN","datePublished":"2026-10-11","mainEntityOfPage":"https://color.aixmb.cn/blog/zh/contrast-checker-wcag.html"}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Hiragino Sans','Noto Sans',sans-serif;line-height:1.9;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}header a:hover{color:#18181b}h1{font-size:1.6rem;line-height:1.35;margin:.75rem 0 .5rem}h2{font-size:1.2rem;margin:2rem 0 .6rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem;margin-bottom:.4rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a></header>
+<article>
+<h1>对比度检测 — WCAG 无障碍配色检查工具（AA/AAA）</h1>
+<p class="meta">配色教程 · 2026 年 10 月更新 · 约 5 分钟阅读</p>
+<p>大约每 12 个男性就有 1 人存在不同程度的色觉障碍，还有大量用户在昏暗屏幕、强光下或远距离阅读。在你的显示器上「看起来没问题」的文字，对他们可能完全读不清。<strong>对比度检测</strong>把感觉变成数字，而这个数字正是 <strong>WCAG</strong> 无障碍标准的基石。本文教你读懂它，并让每一组配色都达标。</p>
+<h2>WCAG 对比度标准到底要求多少</h2>
+<p>WCAG 2.1 对文字与背景的对比度做了最低要求：</p>
+<ul>
+<li><strong>AA 级（多数法规的基准线）</strong>：普通文字 4.5:1；大文字 3:1——大文字指 18.66px 加粗或 24px 常规以上。</li>
+<li><strong>AAA 级（增强要求）</strong>：普通文字 7:1；大文字 4.5:1。部分政府和医疗标准会强制要求。</li>
+<li><strong>非文字元素</strong>：图标、输入框边框、聚焦指示器，按 WCAG 2.1 SC 1.4.11 需要相邻色 3:1。</li>
+</ul>
+<p>比值范围从 1:1（完全相同）到 21:1（白底黑字）。<a href="/contrast">在线对比度检测工具</a>能对任意两色即时计算，并直接给出两级判定结果。</p>
+<h2>为什么「灰字白底」总是不达标</h2>
+<p>浅灰文字是网页上最常见的无障碍问题。中灰 <code>#9ca3af</code> 在白底上只有 2.5:1——连大文字标准都过不了。加深到 <code>#6b7280</code> 就能达到 4.8:1，通过 AA。经验是：检查不达标时先调<strong>亮度</strong>——救对比度的几乎总是亮度，而不是色相。</p>
+<p>好工具会把这一点直接呈现：最好的<a href="/contrast">对比度检查器</a>会给出最近的达标色，一键即可应用。</p>
+<h2>让项目持续合规的工作流</h2>
+<ol>
+<li>用<a href="/">取色器</a>确定品牌色；</li>
+<li>在对比度工具里检验每一组文字/背景——正文、弱化文字、按钮、链接，浅色和深色主题都要测；</li>
+<li>不达标就微调亮度直到通过，保存修正后的色值；</li>
+<li>把通过的搭配写进设计规范，防止下个迭代又把问题带回来。</li>
+</ol>
+<div class="cta">
+<h2>现在就检查你的配色</h2>
+<p>WCAG AA/AAA 即时判定、最近达标色建议、深浅主题都能测。免费，无需注册。</p>
+<a class="btn" href="/contrast">打开对比度检测</a>
+<a class="btn alt" href="/palettes">先做无障碍配色</a>
+</div>
+<h2>常见问题</h2>
+<p><strong>按钮也按 4.5:1 算吗？</strong>按钮上的文字是文字，按文字标准算。按钮边框或填充相对页面背景还需 3:1，才能被识别为可点击控件。</p>
+<p><strong>品牌色上放白字一定可以吗？</strong>取决于品牌色的亮度。白色放在中蓝色上常常达标；放在黄色上几乎永远不行。务必实测，不要凭感觉。</p>
+<p><strong>禁用状态的输入框需要达标吗？</strong>WCAG 豁免不可交互组件，但低对比的禁用态会让很多用户困惑——尽量保持可读。</p>
+<p>检测、修正、沉淀——<a href="/contrast">打开免费对比度检测工具</a>，让每组文字都达标。</p>
+</article>
+<footer>© 2026 Color Pallet — 免费的浏览器颜色工具：<a href="/">取色器</a>、<a href="/gradients">渐变</a>、<a href="/palettes">配色</a>、<a href="/contrast">对比度</a>。</footer>
+</body>
+</html>

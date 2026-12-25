@@ -1,0 +1,7 @@
+# 允许所有搜索引擎抓取整站（Google / Bing / 百度 / 360 / 搜狗 / Yandex / Naver 等）
+# 注意：不要封禁 /assets/，Google 渲染 SPA 页面需要其中的 JS/CSS
+User-agent: *
+Allow: /
+
+# 站点地图
+Sitemap: https://color.aixmb.cn/sitemap-0.xml

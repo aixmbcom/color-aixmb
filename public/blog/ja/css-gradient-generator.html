@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS グラデーション生成 — リニア・放射状・円錐をオンラインで | Color Pallet</title>
+<meta name="description" content="無料の CSS グラデーションジェネレーター：リニア・radial・conic をライブプレビューで調整し、カラーストップを動かして本番レベルの CSS コードをワンクリックコピー。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CSS グラデーション生成 — リニア・放射状・円錐をオンラインで">
+<meta property="og:description" content="ライブプレビュー付きの無料 CSS グラデーションメーカー。コードをワンクリックコピー。">
+<link rel="canonical" href="https://color.aixmb.cn/blog/ja/css-gradient-generator.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/css-gradient-generator.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/css-gradient-generator.html">
+<link rel="alternate" hreflang="ru" href="https://color.aixmb.cn/blog/ru/css-gradient-generator.html">
+<link rel="alternate" hreflang="ja" href="https://color.aixmb.cn/blog/ja/css-gradient-generator.html">
+<link rel="alternate" hreflang="ko" href="https://color.aixmb.cn/blog/ko/css-gradient-generator.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/css-gradient-generator.html">
+<link rel="icon" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"CSS グラデーション生成 — リニア・放射状・円錐","description":"無料の CSS グラデーションジェネレーター。","inLanguage":"ja","datePublished":"2026-10-11","mainEntityOfPage":"https://color.aixmb.cn/blog/ja/css-gradient-generator.html"}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',sans-serif;line-height:2;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}header a:hover{color:#18181b}h1{font-size:1.5rem;line-height:1.4;margin:.75rem 0 .5rem}h2{font-size:1.15rem;margin:2rem 0 .6rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem;margin-bottom:.4rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a></header>
+<article>
+<h1>CSS グラデーション生成 — リニア・放射状・円錐をオンラインで</h1>
+<p class="meta">カラー講座 · 2026年10月更新 · 約5分で読めます</p>
+<p>グラデーションは、インターフェースを一気に洗練させる最も低コストな手段です。ヒーローバナー、ボタンホバー、チャートの塗り、背景の淡い光——すべてグラデーション頼み。しかし <code>linear-gradient()</code> を手書きするのは、角度・ストップ・パーセントの調整が大変。<strong>CSS グラデーションジェネレーター</strong>なら結果をライブで見ながら、本番コードをワンクリックでコピーできます。</p>
+<h2>CSS の3種類のグラデーション</h2>
+<ul>
+<li><strong>リニア（線形）</strong>：直線に沿って色が混ざります。角度が方向を決めます——<code>180deg</code> は上から下、<code>90deg</code> は左から右、<code>45deg</code> は斜め。バナーやボタンの主力。</li>
+<li><strong>ラジアル（放射状）</strong>：中心から放射状に広がります。円にも楕円にも。グロー、スポットライト、ビネットに最適で、中心を角に動かすと流行りの「オーロラ」風に。</li>
+<li><strong>コンィク（円錐）</strong>：円の周りを回るように色が変化します。カラーホイール、進捗リング、装飾的な光芒に。</li>
+</ul>
+<h2>カラーストップ：素人とプロの分かれ目</h2>
+<p>ストップは各色の位置です。0% と 100% の2つだけなら普通のブレンド。0% と 60% に寄せれば2色目が早めに主導権を握り、引きが締まります。大きな面には中間色のストップを50%に足すと、バンディング（縞）を防げます。</p>
+<p><a href="/gradients">ビジュアルなグラデーションメーカー</a>なら、数値を編集する代わりにバー上でストップをドラッグし、プレビューを見ながら調整できます。納得したら、こんなきれいな CSS が出力されます：</p>
+<p><code>background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);</code></p>
+<h2>美しいグラデーションの設計ルール</h2>
+<ol>
+<li><strong>背景は同系色で</strong>——たとえばインディゴからバイオレット。色相をまたぐ（青→オレンジ）と自己主張が強すぎます。</li>
+<li><strong>コントラストに注意。</strong>グラデーション上の文字は WCAG 4.5:1 が必要。<a href="/contrast">コントラストチェッカー</a>で最暗部と最明部をチェックし、中央だけで判断しないこと。</li>
+<li><strong>中間ストップで滑らかに。</strong>大きな面では縞が出ることがあります。中間色のストップが隠してくれます。</li>
+<li><strong>方向はレイアウトに合わせる。</strong>斜めは動的、縦は静か。ボタンはわずかな上明下暗が似合います。</li>
+<li><strong>アニメーションは控えめに。</strong>動かすなら長くゆるく、<code>prefers-reduced-motion</code> を尊重。</li>
+</ol>
+<h2>よくあるユースケースの定番レシピ</h2>
+<ul>
+<li><strong>ヒーロー背景</strong>：<code>linear-gradient(180deg, #0f172a, #1e293b)</code>——白文字が読めるダークスレート。</li>
+<li><strong>プライマリボタン</strong>：<code>linear-gradient(180deg, #3b82f6, #2563eb)</code>——明度差5%で立体感。</li>
+<li><strong>カードのグロー</strong>：<code>radial-gradient(circle at 30% 20%, #6366f133, transparent 60%)</code>——無地背景の角にオーロラ。</li>
+<li><strong>進捗リング</strong>：<code>conic-gradient(#22c55e 0 70%, #e4e4e7 0)</code>——1行で70%のリング。</li>
+</ul>
+<p>これらはすべて、無料の <a href="/gradients">CSS グラデーションジェネレーター</a>でインタラクティブに作れます。ストップを視覚的に設定し、hex/rgb 出力を選び、ワンクリックでコピー。</p>
+<div class="cta">
+<h2>今すぐグラデーションを作る</h2>
+<p>ライブプレビュー、ストップ数無制限、リニア/ラジアル/コンィク対応。変更のたびにクリーンな CSS。ブラウザで無料。</p>
+<a class="btn" href="/gradients">グラデーション生成を開く</a>
+<a class="btn alt" href="/palettes">先にパレットを作る</a>
+</div>
+<h2>よくある質問</h2>
+<p><strong>グラデーションはパフォーマンスに影響しますか？</strong>静的なものは安価で、コンポジターが処理します。background-position のアニメーションは再描画が起きるので、transform/opacity を優先。</p>
+<p><strong>ストップ位置の単位は？</strong>パーセントが最も汎用的。要素の高さが固定なら px も可。</p>
+<p><strong>Safari で見た目が違うのは？</strong>非常に古いブラウザではベンダープレフィックスが必要で、補間が一部異なります。現行 Safari は接頭辞なしで動きます。</p>
+<p>パレットから始める：<a href="/palettes">配色を作り</a>、<a href="/gradients">グラデーションに変え</a>、<a href="/">ピッカーで各色を微調整</a>。</p>
+</article>
+<footer>© 2026 Color Pallet — ブラウザで使える無料カラーツール：<a href="/">ピッカー</a>、<a href="/gradients">グラデーション</a>、<a href="/palettes">パレット</a>、<a href="/contrast">コントラスト</a>。</footer>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HEX/RGB/HSL 颜色转换 — 在线颜色代码互转工具 | Color Pallet</title>
+<meta name="description" content="免费在线颜色代码转换器：HEX 转 RGB、RGB 转 HSL 等任意格式互转，即时精确，支持 CSS 透明度语法和实时预览。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HEX/RGB/HSL 颜色转换 — 在线颜色代码互转工具">
+<meta property="og:description" content="HEX、RGB、HSL 任意格式在线互转，即时精确，支持透明度语法与实时预览。">
+<link rel="canonical" href="https://color.aixmb.cn/blog/zh/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="ru" href="https://color.aixmb.cn/blog/ru/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="ja" href="https://color.aixmb.cn/blog/ja/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="ko" href="https://color.aixmb.cn/blog/ko/hex-rgb-hsl-converter.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/hex-rgb-hsl-converter.html">
+<link rel="icon" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"HEX/RGB/HSL 颜色转换 — 在线颜色代码互转工具","description":"HEX、RGB、HSL 任意格式在线互转，免费。","inLanguage":"zh-CN","datePublished":"2026-10-11","mainEntityOfPage":"https://color.aixmb.cn/blog/zh/hex-rgb-hsl-converter.html"}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Hiragino Sans','Noto Sans',sans-serif;line-height:1.9;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}header a:hover{color:#18181b}h1{font-size:1.6rem;line-height:1.35;margin:.75rem 0 .5rem}h2{font-size:1.2rem;margin:2rem 0 .6rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem;margin-bottom:.4rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a></header>
+<article>
+<h1>HEX/RGB/HSL 颜色转换 — 在线颜色代码互转工具</h1>
+<p class="meta">配色教程 · 2026 年 10 月更新 · 约 4 分钟阅读</p>
+<p>每个生态都有自己偏爱的颜色格式：写 CSS 的习惯用 HEX，游戏引擎要 RGB 浮点数，设计系统则越来越多地用 HSL 来做可扩展的色阶。当工具之间格式打架时，你需要一个<strong>即时又精确</strong>的颜色转换器。本文讲清转换原理、手算容易错在哪，以及怎么带实时预览地转换。</p>
+<h2>HEX、RGB、HSL 是什么关系</h2>
+<ul>
+<li><strong>HEX</strong> 把 RGB 打包成六位十六进制：<code>#3B82F6</code> 表示 R=59、G=130、B=246。缩写 <code>#38F</code> 每一位翻倍展开。</li>
+<li><strong>RGB</strong> 就是同一组数字的十进制写法（0–255），可加透明度：<code>rgb(59 130 246 / 0.5)</code>。</li>
+<li><strong>HSL</strong> 用色相（0–360°）、饱和度（0–100%）、亮度（0–100%）重新表达同一个颜色：<code>hsl(217 91% 60%)</code>。</li>
+</ul>
+<p>三者描述的是完全相同的颜色——转换只是数学运算。HEX→RGB 是逐对拆解十六进制；RGB→HSL 是坐标转换。手算可行但又慢又容易错，用带实时预览的 <a href="/">HEX 转 RGB 工具</a>可以同时解决这两个问题。</p>
+<h2>手动转换最常见的三个错误</h2>
+<ol>
+<li><strong>舍入漂移。</strong>把 HSL 亮度四舍五入到整数，渲染出的颜色就会有细微偏差，必要时保留一位小数。</li>
+<li><strong>忘记透明度。</strong>八位 HEX（<code>#3B82F680</code>）的最后两位是透明度，很多人根本不知道它的存在，结果「颜色怎么变透明了」。</li>
+<li><strong>项目里混用格式。</strong>一个样式表里出现三种格式，没法维护。选定一种主格式，其他一律转换过来。</li>
+</ol>
+<h2>为什么设计系统偏爱 HSL</h2>
+<p>令牌用 HSL 表示时，生成 50–950 的灰阶完全是机械操作：锁定色相和饱和度，逐级调亮度。悬停态就是「亮度减 5%」，边框就是「饱和度减 20%」。用<a href="/">免费颜色转换工具</a>把品牌 HEX 转成 HSL，整套色阶就从它自然生长出来。</p>
+<h2>速查：常见颜色的三种写法</h2>
+<ul>
+<li>黑色：<code>#000000</code> = <code>rgb(0 0 0)</code> = <code>hsl(0 0% 0%)</code></li>
+<li>白色：<code>#FFFFFF</code> = <code>rgb(255 255 255)</code> = <code>hsl(0 0% 100%)</code></li>
+<li>Tailwind blue-500：<code>#3B82F6</code> = <code>rgb(59 130 246)</code> = <code>hsl(217 91% 60%)</code></li>
+<li>Tailwind red-500：<code>#EF4444</code> = <code>rgb(239 68 68)</code> = <code>hsl(0 84% 60%)</code></li>
+<li>Tailwind green-500：<code>#22C55E</code> = <code>rgb(34 197 94)</code> = <code>hsl(142 71% 45%)</code></li>
+</ul>
+<div class="cta">
+<h2>马上转换任意颜色</h2>
+<p>输入或粘贴任意格式——HEX、RGB、HSL——即刻得到全部格式，实时预览，一键复制。免费，支持五种语言。</p>
+<a class="btn" href="/">打开颜色转换器</a>
+<a class="btn alt" href="/palettes">转完做个色板</a>
+</div>
+<h2>常见问题</h2>
+<p><strong>HEX 和 RGB 完全等价吗？</strong>是的——都是 sRGB 通道，HEX 只是十六进制写法，互相转换不会丢失任何颜色信息。</p>
+<p><strong>CMYK 呢？</strong>CMYK 是印刷色彩空间，和设备相关。在线转换只是近似值，正式印刷请向印厂索取打样。</p>
+<p><strong>HEX 大小写有区别吗？</strong>没有，<code>#3b82f6</code> 和 <code>#3B82F6</code> 完全相同——但在代码库里要统一写法。</p>
+<p>转换、预览、复制——<a href="/">试试免费在线颜色转换器</a>。</p>
+</article>
+<footer>© 2026 Color Pallet — 免费的浏览器颜色工具：<a href="/">取色器</a>、<a href="/gradients">渐变</a>、<a href="/palettes">配色</a>、<a href="/contrast">对比度</a>。</footer>
+</body>
+</html>

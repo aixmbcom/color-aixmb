@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Color Blind Friendly Design — Accessible Color Choices That Work | Color Pallet</title>
+<meta name="description" content="How to design for color vision deficiency: never rely on hue alone, keep luminance contrast, pick colorblind-safe palettes, and test contrast — with free online tools.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Color Blind Friendly Design — Accessible Color Choices That Work">
+<meta property="og:description" content="Design for color vision deficiency: hue redundancy, luminance contrast, safe palettes — with free tools.">
+<link rel="canonical" href="https://color.aixmb.cn/blog/en/color-blind-friendly-design.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/color-blind-friendly-design.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/color-blind-friendly-design.html">
+<link rel="alternate" hreflang="ru" href="https://color.aixmb.cn/blog/ru/color-blind-friendly-design.html">
+<link rel="alternate" hreflang="ja" href="https://color.aixmb.cn/blog/ja/color-blind-friendly-design.html">
+<link rel="alternate" hreflang="ko" href="https://color.aixmb.cn/blog/ko/color-blind-friendly-design.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/color-blind-friendly-design.html">
+<link rel="icon" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Color Blind Friendly Design — Accessible Color Choices That Work","description":"Design for color vision deficiency with free tools.","inLanguage":"en","datePublished":"2026-10-11","mainEntityOfPage":"https://color.aixmb.cn/blog/en/color-blind-friendly-design.html"}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei','Hiragino Sans','Noto Sans',sans-serif;line-height:1.75;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}header a:hover{color:#18181b}h1{font-size:1.7rem;line-height:1.3;margin:.75rem 0 .5rem}h2{font-size:1.25rem;margin:2rem 0 .6rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a></header>
+<article>
+<h1>Color Blind Friendly Design — Accessible Color Choices That Work</h1>
+<p class="meta">Color Guides · Updated October 2026 · 5 min read</p>
+<p>Around 8% of men and 0.5% of women live with color vision deficiency. For them, a red error on a green background can be invisible — literally. <strong>Color blind friendly design</strong> is not a niche concern; it is how you make products usable for everyone with minimal extra effort. Here are the rules that matter.</p>
+<h2>Rule 1: Never encode meaning in hue alone</h2>
+<p>The single most important principle. Every color signal needs a second channel: icons, labels, patterns, position, or shape. “Red = error” becomes a red icon <em>plus</em> a text label. Chart series get direct labels or distinct line styles, not just distinct colors. Forms get error messages beside fields, not just red borders.</p>
+<h2>Rule 2: Keep luminance contrast high</h2>
+<p>Most color vision deficiencies affect hue perception far more than lightness perception. Two colors with clearly different lightness remain distinguishable even to someone who cannot tell their hues apart. So when you build palettes, vary lightness aggressively across series — a <a href="/contrast">contrast checker</a> that reports the ratio for any pair is your verification tool.</p>
+<h2>Rule 3: Prefer safe palette shapes</h2>
+<p>Certain combinations are safe by construction: blue vs. orange (the classic Okabe-Ito pairing), blue vs. yellow, dark vs. light of the same hue. Dangerous pairs are red/green and green/brown. When generating schemes with a <a href="/palettes">palette generator</a>, test the intended pairs rather than trusting hue relationships alone.</p>
+<h2>Rule 4: Design states beyond color</h2>
+<ul>
+<li><strong>Links:</strong> underline them, or add another visual cue — never rely on color alone.</li>
+<li><strong>Focus states:</strong> use visible outlines, not subtle color shifts.</li>
+<li><strong>Toggles and tags:</strong> add icons or text badges alongside color fills.</li>
+<li><strong>Charts:</strong> allow pattern fills or direct labeling on hover for the worst case.</li>
+</ul>
+<h2>Rule 5: Check text contrast for everyone anyway</h2>
+<p>Color vision deficiency is one accessibility axis; low vision is another. WCAG's 4.5:1 requirement protects both. A <a href="/contrast">WCAG contrast checker</a> covers the measurable part; the hue-redundancy rules above cover the part automation cannot.</p>
+<div class="cta">
+<h2>Make your palette accessible now</h2>
+<p>Check every color pair in seconds — free contrast testing with AA/AAA verdicts and suggestions.</p>
+<a class="btn" href="/contrast">Open Contrast Checker</a>
+<a class="btn alt" href="/palettes">Build a Safe Palette</a>
+</div>
+<h2>FAQ</h2>
+<p><strong>Which palette types are safest?</strong> Monochromatic and blue–orange complementary schemes behave best. Avoid basing a whole design on red-green distinctions.</p>
+<p><strong>Do I need a simulator?</strong> Helpful for empathy, but the durable fixes are structural: redundancy, luminance contrast, and labels. A simulator can't verify those — a contrast checker can.</p>
+<p><strong>Does dark mode help?</strong> Not by itself. The same hue-redundancy rules apply in dark themes; test those pairs too.</p>
+<p>Design for everyone: <a href="/contrast">check your pairs</a>, <a href="/palettes">regenerate safely</a>, <a href="/">fine-tune in the picker</a> — all free on Color Pallet.</p>
+</article>
+<footer>© 2026 Color Pallet — free browser tools for colors: <a href="/">picker</a>, <a href="/gradients">gradients</a>, <a href="/palettes">palettes</a>, <a href="/contrast">contrast</a>.</footer>
+</body>
+</html>

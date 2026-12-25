@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>색약·색맹 친화적 디자인 — 접근성 배색 가이드 | Color Pallet</title>
+<meta name="description" content="색각 이상 사용자를 위한 배색 가이드: 적록·청황 색약 이해, 색에만 의존하지 않는 UI, 시뮬레이션 검증, WCAG 판정까지. 무료 도구로 확인.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="색약·색맹 친화적 디자인 — 접근성 배색 가이드">
+<meta property="og:description" content="색각 이상을 이해하고 색에만 의존하지 않는 UI를 만드는 실전 가이드.">
+<link rel="canonical" href="https://color.aixmb.cn/blog/ko/color-blind-friendly-design.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/color-blind-friendly-design.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/color-blind-friendly-design.html">
+<link rel="alternate" hreflang="ru" href="https://color.aixmb.cn/blog/ru/color-blind-friendly-design.html">
+<link rel="alternate" hreflang="ja" href="https://color.aixmb.cn/blog/ja/color-blind-friendly-design.html">
+<link rel="alternate" hreflang="ko" href="https://color.aixmb.cn/blog/ko/color-blind-friendly-design.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/color-blind-friendly-design.html">
+<link rel="icon" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"색약·색맹 친화적 디자인 — 접근성 배색 가이드","description":"색각 이상 친화적 배색을 무료 도구로 검증.","inLanguage":"ko","datePublished":"2026-10-11","mainEntityOfPage":"https://color.aixmb.cn/blog/ko/color-blind-friendly-design.html"}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif;line-height:1.9;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}header a:hover{color:#18181b}h1{font-size:1.5rem;line-height:1.4;margin:.75rem 0 .5rem}h2{font-size:1.15rem;margin:2rem 0 .6rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem;margin-bottom:.4rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a></header>
+<article>
+<h1>색약·색맹 친화적 디자인 — 접근성 배색 가이드</h1>
+<p class="meta">컬러 가이드 · 2026년 10월 업데이트 · 약 6분 읽기</p>
+<p>남성의 약 8%, 여성의 약 0.5%가 색각 이상을 갖고 있습니다. 사용자 100명이면 4~5명이 여러분이 보는 빨강과 초록을 다르게 봅니다. <strong>색약 친화적 디자인</strong>은 자선 사업이 아니라, 더 많은 사용자가 여러분의 제품을 쓰게 만드는 엔지니어링입니다.</p>
+<h2>색각 이상의 세 가지 주요 유형</h2>
+<ul>
+<li><strong>적색약(Protanopia)·녹색약(Deuteranopia):</strong> 가장 흔함. 빨강과 초록이 구분되지 않고, 특히 비슷한 명도에서는 완전히 동일해 보임.</li>
+<li><strong>청황색맹(Tritanopia):</strong> 드묾. 파랑과 노랑, 그리고 파랑-초록 축이 흐려짐.</li>
+<li><strong>전색맹(Achromatopsia):</strong> 극히 드묾. 색 없이 명도만 보임 — 대비 설계의 궁극적 테스트 케이스.</li>
+</ul>
+<h2>핵심 원칙: 색은 유일한 신호가 되어서는 안 된다</h2>
+<p>WCAG 1.4.1(색 사용)의 본질입니다. 흔한 실패 사례와 고침:</p>
+<ul>
+<li><strong>폼 검증:</strong> 빨간 테두리만 → 아이콘 + 텍스트 메시지 추가</li>
+<li><strong>상태 표시:</strong> 초록=성공/빨강=실패 배지 → 체크·X 아이콘 + 라벨 병행</li>
+<li><strong>차트:</strong> 빨강/초록 계열만 → 파랑-주황 계열이나 단색의 명도 변주 + 패턴·직접 라벨링</li>
+<li><strong>링크:</strong> 색으로만 구분 → 밑줄 추가</li>
+</ul>
+<h2>안전한 배색 조합과 검증</h2>
+<p>파랑-주황 대비는 대부분의 색각 이상에서 구분됩니다. 초록을 쓰더라도 노랑 기울기가 강한 "라임" 톤은 적록 색약자에게 구분 가능한 경우가 많습니다. 중요한 것은 조합을 <strong>측정</strong>하는 것:</p>
+<ol>
+<li><a href="/palettes">팔레트 생성기</a>로 후보 배색을 만들고</li>
+<li><a href="/contrast">대비 검사기</a>로 명도 차이가 충분한지 판정하세요 — 색상이 구분되지 않아도 명도 차이가 크면 정보가 살아남습니다.</li>
+<li>시뮬레이션 필터(브라우저 확장, OS 접근성 기능)로 실제 화면을 확인</li>
+</ol>
+<div class="cta">
+<h2>오늘 배색의 접근성 검증하기</h2>
+<p>대비 판정, 명도 분석, 팔레트 생성 — 전부 무료, 브라우저에서 즉시.</p>
+<a class="btn" href="/contrast">대비 검사기 열기</a>
+<a class="btn alt" href="/palettes">접근 가능한 팔레트 만들기</a>
+</div>
+<h2>자주 묻는 질문</h2>
+<p><strong>브랜드 색이 빨강과 초록인데 포기해야 하나요?</strong>아니요. 색을 바꾸는 대신 아이콘·패턴·명도 차이로 정보를 보강하면 됩니다. 대부분의 수정은 배색이 아니라 신호 체계의 문제입니다.</p>
+<p><strong>다크 모드는 색약 사용자에게 도움이 되나요?</strong>경우에 따라 다릅니다. 핵심은 테마와 무관하게 명도 대비를 유지하는 것 — <a href="/contrast">검사기</a>로 두 테마 모두 판정하세요.</p>
+<p><strong>테스트에 시뮬레이터만으로 충분한가요?</strong>좋은 출발점이지만 실제 사용자 테스트가 대체할 수는 없습니다. 최소한 명도 대비라는 객관적 기준으로 자동 판정을 병행하세요.</p>
+<p>모두가 쓸 수 있는 색은 더 많은 고객을 의미합니다 — <a href="/contrast">무료 대비 검사기</a>로 오늘 확인하세요.</p>
+</article>
+<footer>© 2026 Color Pallet — 브라우저에서 쓰는 무료 컬러 도구: <a href="/">선택기</a>, <a href="/gradients">그라데이션</a>, <a href="/palettes">팔레트</a>, <a href="/contrast">대비</a>.</footer>
+</body>
+</html>
