@@ -6,3 +6,6 @@
 - 颜色对比度检测: https://color.aixmb.cn/contrast
 - 配色博客: https://color.aixmb.cn/blog
 - 站点地图: https://color.aixmb.cn/sitemap.xml
+- PPT配色60-30-10实操: https://color.aixmb.cn/blog/zh/ppt-color-scheme-60-30-10.html
+- CSS渐变文字和渐变按钮代码: https://color.aixmb.cn/blog/zh/css-gradient-text-button.html
+- 网页文字对比度4.5:1调合格: https://color.aixmb.cn/blog/zh/fix-text-contrast-4-5.html

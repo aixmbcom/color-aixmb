@@ -13,7 +13,7 @@ export default function BlogPage() {
           <li key={post.slug} className="flex">
             {/* 文章本体是 public/blog/ 下的静态 HTML，需要整页跳转，因此不用 SPA Link */}
             <a
-              href={`/blog/${lang}/${post.slug}.html`}
+              href={`/blog/${!post.langs || post.langs.includes(lang) ? lang : 'en'}/${post.slug}.html`}
               className="group flex flex-1 flex-col gap-1.5 rounded-lg border bg-background p-4 transition-colors hover:bg-muted/50"
             >
               <span className="font-medium leading-snug underline-offset-2 group-hover:underline">

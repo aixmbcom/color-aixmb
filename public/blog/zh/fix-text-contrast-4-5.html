@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网页文字看不清？对比度4.5:1一步步调到合格 | Color Pallet</title>
+<meta name="description" content="浅灰字、彩色按钮白字、渐变背景压字最容易看不清。实测翻车组合、取色测比值、只调明度复测，一步步把对比度调到4.5:1合格。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="网页文字看不清？对比度4.5:1一步步调到合格">
+<meta property="og:description" content="浅灰字、彩色按钮白字、渐变背景压字最容易看不清。实测翻车组合、取色测比值、只调明度复测，一步步把对比度调到4.5:1合格。">
+<meta property="og:url" content="https://color.aixmb.cn/blog/zh/fix-text-contrast-4-5.html">
+<meta property="og:image" content="https://color.aixmb.cn/og.png">
+<link rel="canonical" href="https://color.aixmb.cn/blog/zh/fix-text-contrast-4-5.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/fix-text-contrast-4-5.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/fix-text-contrast-4-5.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/fix-text-contrast-4-5.html">
+<link rel="icon" href="/favicon.svg">
+<script defer src="https://umami.aixmb.cn/script.js" data-website-id="600fe691-8234-4925-88ef-d33a264c0664"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "网页文字看不清？对比度4.5:1一步步调到合格", "description": "浅灰字、彩色按钮白字、渐变背景压字最容易看不清。实测翻车组合、取色测比值、只调明度复测，一步步把对比度调到4.5:1合格。", "inLanguage": "zh-CN", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "mainEntityOfPage": "https://color.aixmb.cn/blog/zh/fix-text-contrast-4-5.html", "author": {"@type": "Organization", "name": "Color Pallet"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "网页文字对比度多少合格？", "acceptedAnswer": {"@type": "Answer", "text": "WCAG AA普通正文至少4.5:1，大号文字至少3:1。白底最浅的合格灰约#767676。"}}, {"@type": "Question", "name": "对比度不合格怎么改不换品牌色？", "acceptedAnswer": {"@type": "Answer", "text": "保持色相饱和度，只调明度：浅底加深文字、深底提亮文字，复测到4.5:1以上。"}}]}]}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Hiragino Sans','Noto Sans',sans-serif;line-height:1.9;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}h1{font-size:1.6rem;line-height:1.35;margin:.75rem 0 .5rem}h2{font-size:1.2rem;margin:2rem 0 .6rem}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em}pre{background:#18181b;color:#f4f4f5;border-radius:10px;padding:1rem;overflow-x:auto;margin:0 0 1rem;line-height:1.6}pre code{background:none;color:inherit;padding:0}table{width:100%;border-collapse:collapse;margin:0 0 1rem;font-size:.92rem;display:block;overflow-x:auto}th,td{border:1px solid #e4e4e7;padding:.5rem .6rem;text-align:left;white-space:nowrap}th{background:#f4f4f5}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem;margin-bottom:.4rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}.sw{display:inline-block;width:.9em;height:.9em;border-radius:3px;vertical-align:-.1em;margin-right:.3em;border:1px solid #d4d4d8}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a> · <a href="/blog">博客</a> · <a href="/blog/en/fix-text-contrast-4-5.html">English</a></header>
+<article>
+<h1>网页文字看不清？对比度4.5:1一步步调到合格</h1>
+<p class="meta">配色教程 · 发布于 2026年12月25日 · 更新于 2026年12月25日</p>
+
+<p>“字太浅了看不清”是用户最常见的抱怨，也是最容易修的：不用改版式，不用换品牌色，多数情况把文字加深一两档就合格。标准只有一条先记住：<strong>普通正文对比度至少 4.5:1，大号文字至少 3:1</strong>，这是 WCAG AA 的底线。</p>
+<h2>先看实测翻车组合</h2>
+<table><tr><th>组合</th><th>比值</th><th>判定</th></tr>
+<tr><td><span class="sw" style="background:#999999"></span>#999999 灰字 / 白底</td><td>约2.85:1</td><td>不合格，说明文字最爱用它</td></tr>
+<tr><td><span class="sw" style="background:#767676"></span>#767676 灰字 / 白底</td><td>约4.54:1</td><td>刚合格，白底最浅的合格灰</td></tr>
+<tr><td>白字 / <span class="sw" style="background:#F59E0B"></span>#F59E0B 橙按钮</td><td>约2.2:1</td><td>不合格，亮色按钮别用白字</td></tr>
+<tr><td>白字 / <span class="sw" style="background:#2563EB"></span>#2563EB 蓝按钮</td><td>约5.2:1</td><td>合格</td></tr>
+<tr><td><span class="sw" style="background:#9CA3AF"></span>#9CA3AF / 白底</td><td>约2.5:1</td><td>不合格，占位符和辅助字重灾区</td></tr></table>
+<p>规律很明显：<strong>出问题的是明度，不是色相</strong>。灰太浅、按钮太亮、背景太花，全是明度没拉开。</p>
+<h2>一步步调到合格</h2>
+<ol>
+<li><strong>取色。</strong>在<a href="/">取色器</a>里输入或吸取现在的文字色和背景色，记下 HEX。</li>
+<li><strong>测比值。</strong>把两色放进<a href="/contrast">对比度检测</a>，看比值和 AA 判定，不要凭眼睛估。</li>
+<li><strong>只调明度。</strong>回到取色器，保持色相和饱和度，只把文字明度往下拖（深色背景则往上），品牌感不丢。</li>
+<li><strong>复测到 4.5:1 以上。</strong>刚好 4.5 是及格线，留一点余量到 4.8 左右，换屏幕和强光下更稳。</li>
+<li><strong>顺手查状态色。</strong>悬停、禁用、占位符、链接色逐个测，它们最先翻车。</li>
+</ol>
+<h2>三个特殊场景</h2>
+<h3>渐变或图片背景压字</h3>
+<p>取背景里<strong>最接近文字明度</strong>的那一处测，也就是最差值。渐变两端都测，浅端过不了就给文字加深色遮罩或换深字，不要指望平均值。</p>
+<h3>彩色按钮白字</h3>
+<p>黄、橙、浅绿按钮白字几乎必挂。两条路：按钮压深一档继续白字，或保留亮色改深色字。哪个顺眼用哪个，但要测。</p>
+<h3>深色模式</h3>
+<p>浅色模式合格不等于深色合格。深底上中灰字同样翻车，正文用接近白的浅灰，辅助字也别低于 4.5:1。</p>
+<div class="cta"><h2>现在测你的文字</h2><p>输入文字色和背景色，立刻看比值和判定；不达标只调明度再复测。</p><a class="btn" href="/contrast">打开对比度检测</a><a class="btn alt" href="/">先去取色</a></div>
+<h2>常见问题</h2>
+<p><strong>大标题也要 4.5:1 吗？</strong>大号文字（约24px常规或18.66px加粗以上）AA 要求 3:1。正文和按钮字按 4.5:1。</p>
+<p><strong>品牌色测出来不合格，必须换色吗？</strong>不用换色相，只调明度。品牌蓝加深一档，识别度还在，对比度就够了。</p>
+<p><strong>占位符文字也要达标吗？</strong>严格说占位符常被豁免，但太浅用户填表时看不清提示，建议同样测到 4.5:1 附近。</p>
+
+</article>
+<footer>© 2026 Color Pallet — 免费的浏览器颜色工具：<a href="/">取色器</a>、<a href="/gradients">渐变</a>、<a href="/palettes">配色</a>、<a href="/contrast">对比度</a>、<a href="/blog">博客</a>。</footer>
+</body>
+</html>

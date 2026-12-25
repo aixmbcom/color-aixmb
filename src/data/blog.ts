@@ -4,6 +4,8 @@ export interface BlogPost {
   slug: string
   title: Record<Locale, string>
   description: Record<Locale, string>
+  /** 有静态文章页的语言；缺省为五语全有。无译文时列表回退英文版，不跳 404。 */
+  langs?: readonly Locale[]
 }
 
 /**
@@ -12,6 +14,60 @@ export interface BlogPost {
  * 列表顺序即展示顺序。
  */
 export const BLOG_POSTS: readonly BlogPost[] = [
+  {
+    slug: 'ppt-color-scheme-60-30-10',
+    langs: ['zh', 'en'],
+    title: {
+      en: 'Why Your Slides Look Cheap: The 60-30-10 Color Rule in Practice',
+      zh: 'PPT配色为什么显廉价？主色60、辅助30、点缀10实操',
+      ru: 'Why Your Slides Look Cheap: The 60-30-10 Color Rule in Practice',
+      ja: 'Why Your Slides Look Cheap: The 60-30-10 Color Rule in Practice',
+      ko: 'Why Your Slides Look Cheap: The 60-30-10 Color Rule in Practice',
+    },
+    description: {
+      en: 'Slides look cheap when every color fights for attention. Apply the 60-30-10 rule, generate a palette, and check text contrast before you present.',
+      zh: 'PPT配色花哨显廉价，多半是颜色平均用力。用主色60%、辅助30%、点缀10%分配面积，投影前一步步改好。',
+      ru: 'Slides look cheap when every color fights for attention. Apply the 60-30-10 rule, generate a palette, and check text contrast before you present.',
+      ja: 'Slides look cheap when every color fights for attention. Apply the 60-30-10 rule, generate a palette, and check text contrast before you present.',
+      ko: 'Slides look cheap when every color fights for attention. Apply the 60-30-10 rule, generate a palette, and check text contrast before you present.',
+    },
+  },
+  {
+    slug: 'css-gradient-text-button',
+    langs: ['zh', 'en'],
+    title: {
+      en: 'CSS Gradient Text and Gradient Buttons: Copy-Paste Code',
+      zh: 'CSS渐变文字和渐变按钮怎么做？代码复制就能用',
+      ru: 'CSS Gradient Text and Gradient Buttons: Copy-Paste Code',
+      ja: 'CSS Gradient Text and Gradient Buttons: Copy-Paste Code',
+      ko: 'CSS Gradient Text and Gradient Buttons: Copy-Paste Code',
+    },
+    description: {
+      en: 'Gradient text needs three declarations, gradient border buttons need a mask trick. Full copy-paste CSS with fallbacks, plus a generator to pick colors.',
+      zh: 'CSS渐变文字三件套、渐变边框按钮、-webkit前缀与@supports兜底，一次讲清，代码复制就能用。',
+      ru: 'Gradient text needs three declarations, gradient border buttons need a mask trick. Full copy-paste CSS with fallbacks, plus a generator to pick colors.',
+      ja: 'Gradient text needs three declarations, gradient border buttons need a mask trick. Full copy-paste CSS with fallbacks, plus a generator to pick colors.',
+      ko: 'Gradient text needs three declarations, gradient border buttons need a mask trick. Full copy-paste CSS with fallbacks, plus a generator to pick colors.',
+    },
+  },
+  {
+    slug: 'fix-text-contrast-4-5',
+    langs: ['zh', 'en'],
+    title: {
+      en: 'Text Hard to Read? Fix Contrast to 4.5:1 Step by Step',
+      zh: '网页文字看不清？对比度4.5:1一步步调到合格',
+      ru: 'Text Hard to Read? Fix Contrast to 4.5:1 Step by Step',
+      ja: 'Text Hard to Read? Fix Contrast to 4.5:1 Step by Step',
+      ko: 'Text Hard to Read? Fix Contrast to 4.5:1 Step by Step',
+    },
+    description: {
+      en: 'Light gray text, white text on bright buttons, and text over gradients fail contrast most often. Measure, adjust lightness only, and recheck to 4.5:1.',
+      zh: '浅灰字、彩色按钮白字、渐变背景压字最容易看不清。实测翻车组合，只调明度一步步调到4.5:1合格。',
+      ru: 'Light gray text, white text on bright buttons, and text over gradients fail contrast most often. Measure, adjust lightness only, and recheck to 4.5:1.',
+      ja: 'Light gray text, white text on bright buttons, and text over gradients fail contrast most often. Measure, adjust lightness only, and recheck to 4.5:1.',
+      ko: 'Light gray text, white text on bright buttons, and text over gradients fail contrast most often. Measure, adjust lightness only, and recheck to 4.5:1.',
+    },
+  },
   {
     slug: 'online-color-picker',
     title: {

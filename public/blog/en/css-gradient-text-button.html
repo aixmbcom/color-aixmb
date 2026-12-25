@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS Gradient Text and Gradient Buttons: Copy-Paste Code | Color Pallet</title>
+<meta name="description" content="Gradient text needs three declarations, gradient border buttons need a mask trick. Full copy-paste CSS with fallbacks, plus a generator to pick colors.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CSS Gradient Text and Gradient Buttons: Copy-Paste Code">
+<meta property="og:description" content="Gradient text needs three declarations, gradient border buttons need a mask trick. Full copy-paste CSS with fallbacks, plus a generator to pick colors.">
+<meta property="og:url" content="https://color.aixmb.cn/blog/en/css-gradient-text-button.html">
+<meta property="og:image" content="https://color.aixmb.cn/og.png">
+<link rel="canonical" href="https://color.aixmb.cn/blog/en/css-gradient-text-button.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/css-gradient-text-button.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/css-gradient-text-button.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/css-gradient-text-button.html">
+<link rel="icon" href="/favicon.svg">
+<script defer src="https://umami.aixmb.cn/script.js" data-website-id="600fe691-8234-4925-88ef-d33a264c0664"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "CSS Gradient Text and Gradient Buttons: Copy-Paste Code", "description": "Gradient text needs three declarations, gradient border buttons need a mask trick. Full copy-paste CSS with fallbacks, plus a generator to pick colors.", "inLanguage": "en", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "mainEntityOfPage": "https://color.aixmb.cn/blog/en/css-gradient-text-button.html", "author": {"@type": "Organization", "name": "Color Pallet"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is my gradient text invisible?", "acceptedAnswer": {"@type": "Answer", "text": "You need all three: gradient background, background-clip:text with the -webkit- prefix, and color:transparent."}}, {"@type": "Question", "name": "How do I make a rounded gradient border button?", "acceptedAnswer": {"@type": "Answer", "text": "Layer a solid padding-box background over a gradient border-box background with a transparent border."}}]}]}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Hiragino Sans','Noto Sans',sans-serif;line-height:1.9;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}h1{font-size:1.6rem;line-height:1.35;margin:.75rem 0 .5rem}h2{font-size:1.2rem;margin:2rem 0 .6rem}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em}pre{background:#18181b;color:#f4f4f5;border-radius:10px;padding:1rem;overflow-x:auto;margin:0 0 1rem;line-height:1.6}pre code{background:none;color:inherit;padding:0}table{width:100%;border-collapse:collapse;margin:0 0 1rem;font-size:.92rem;display:block;overflow-x:auto}th,td{border:1px solid #e4e4e7;padding:.5rem .6rem;text-align:left;white-space:nowrap}th{background:#f4f4f5}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem;margin-bottom:.4rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}.sw{display:inline-block;width:.9em;height:.9em;border-radius:3px;vertical-align:-.1em;margin-right:.3em;border:1px solid #d4d4d8}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a> · <a href="/blog">Blog</a> · <a href="/blog/zh/css-gradient-text-button.html">中文版</a></header>
+<article>
+<h1>CSS Gradient Text and Gradient Buttons: Copy-Paste Code</h1>
+<p class="meta">Color guide · Published December 25, 2026 · Updated December 25, 2026</p>
+
+<p>Gradient backgrounds are easy. Gradient text and gradient border buttons are where things break: invisible text, uneven borders, browser differences. These three snippets work as-is; pick colors in the <a href="/gradients">gradient generator</a> first.</p>
+<h2>Gradient text: three declarations</h2>
+<pre><code>.gradient-text{
+  background:linear-gradient(90deg,#2563EB,#7C3AED);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}</code></pre>
+<p>The gradient becomes the background, the background is clipped to the text shape, and transparent text lets it show through. Skip the -webkit- prefix and Chrome/Safari ignore the clip. Add an @supports fallback so older browsers get solid text instead of invisible text.</p>
+<pre><code>@supports not ((background-clip:text) or (-webkit-background-clip:text)){
+  .gradient-text{color:#2563EB;background:none}
+}</code></pre>
+<h2>Filled gradient button</h2>
+<pre><code>.btn-gradient{
+  background:linear-gradient(135deg,#2563EB,#7C3AED);
+  color:#fff;border:0;border-radius:10px;
+  padding:.7rem 1.4rem;font-weight:700;cursor:pointer;
+}
+.btn-gradient:hover{filter:brightness(1.08)}</code></pre>
+<p>Check both gradient ends against white text in the <a href="/contrast">contrast checker</a>; the lighter end fails first. Normal text needs at least 4.5:1.</p>
+<h2>Gradient border button</h2>
+<pre><code>.btn-outline{
+  border:2px solid transparent;border-radius:10px;
+  background:
+    linear-gradient(#fff,#fff) padding-box,
+    linear-gradient(135deg,#2563EB,#7C3AED) border-box;
+  color:#1D4ED8;padding:.65rem 1.35rem;font-weight:700;
+}</code></pre>
+<p>Two background layers: solid color clipped to the padding box, gradient filling the border box. Match the inner color to your page background, including dark mode. Unlike border-image, corners stay clean.</p>
+<div class="cta"><h2>Pick colors, then paste the code</h2><p>Drag stops, set the angle, copy the CSS into the snippets above.</p><a class="btn" href="/gradients">Open gradient generator</a><a class="btn alt" href="/contrast">Check button contrast</a></div>
+<h2>FAQ</h2>
+<p><strong>Gradient text invisible in Safari?</strong> You probably missed -webkit-background-clip:text.</p>
+<p><strong>Gradient animation janky?</strong> Animate background-position with background-size at 200%, not the gradient itself.</p>
+
+</article>
+<footer>© 2026 Color Pallet — free browser color tools: <a href="/">picker</a>, <a href="/gradients">gradients</a>, <a href="/palettes">palettes</a>, <a href="/contrast">contrast</a>, <a href="/blog">blog</a>.</footer>
+</body>
+</html>

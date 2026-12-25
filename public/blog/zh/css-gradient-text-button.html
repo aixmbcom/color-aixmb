@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS渐变文字和渐变按钮怎么做？代码复制就能用 | Color Pallet</title>
+<meta name="description" content="CSS渐变文字三件套、渐变边框按钮、-webkit前缀与@supports兜底，一次讲清。先用渐变生成器调色，再复制代码落地。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CSS渐变文字和渐变按钮怎么做？代码复制就能用">
+<meta property="og:description" content="CSS渐变文字三件套、渐变边框按钮、-webkit前缀与@supports兜底，一次讲清。先用渐变生成器调色，再复制代码落地。">
+<meta property="og:url" content="https://color.aixmb.cn/blog/zh/css-gradient-text-button.html">
+<meta property="og:image" content="https://color.aixmb.cn/og.png">
+<link rel="canonical" href="https://color.aixmb.cn/blog/zh/css-gradient-text-button.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/css-gradient-text-button.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/css-gradient-text-button.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/css-gradient-text-button.html">
+<link rel="icon" href="/favicon.svg">
+<script defer src="https://umami.aixmb.cn/script.js" data-website-id="600fe691-8234-4925-88ef-d33a264c0664"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "CSS渐变文字和渐变按钮怎么做？代码复制就能用", "description": "CSS渐变文字三件套、渐变边框按钮、-webkit前缀与@supports兜底，一次讲清。先用渐变生成器调色，再复制代码落地。", "inLanguage": "zh-CN", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "mainEntityOfPage": "https://color.aixmb.cn/blog/zh/css-gradient-text-button.html", "author": {"@type": "Organization", "name": "Color Pallet"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "CSS渐变文字为什么看不见？", "acceptedAnswer": {"@type": "Answer", "text": "三件套缺一不可：渐变背景、background-clip:text（含-webkit-前缀）、color:transparent。漏任何一个字都会消失或变实色。"}}, {"@type": "Question", "name": "渐变边框按钮怎么做圆角？", "acceptedAnswer": {"@type": "Answer", "text": "用两层背景法：内层纯色padding-box、外层渐变border-box，圆角由border-radius控制，不用border-image。"}}]}]}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Hiragino Sans','Noto Sans',sans-serif;line-height:1.9;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}h1{font-size:1.6rem;line-height:1.35;margin:.75rem 0 .5rem}h2{font-size:1.2rem;margin:2rem 0 .6rem}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em}pre{background:#18181b;color:#f4f4f5;border-radius:10px;padding:1rem;overflow-x:auto;margin:0 0 1rem;line-height:1.6}pre code{background:none;color:inherit;padding:0}table{width:100%;border-collapse:collapse;margin:0 0 1rem;font-size:.92rem;display:block;overflow-x:auto}th,td{border:1px solid #e4e4e7;padding:.5rem .6rem;text-align:left;white-space:nowrap}th{background:#f4f4f5}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem;margin-bottom:.4rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem}.sw{display:inline-block;width:.9em;height:.9em;border-radius:3px;vertical-align:-.1em;margin-right:.3em;border:1px solid #d4d4d8}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a> · <a href="/blog">博客</a> · <a href="/blog/en/css-gradient-text-button.html">English</a></header>
+<article>
+<h1>CSS渐变文字和渐变按钮怎么做？代码复制就能用</h1>
+<p class="meta">配色教程 · 发布于 2026年12月25日 · 更新于 2026年12月25日</p>
+
+<p>渐变背景好写，渐变文字和渐变边框按钮却总差一口气：文字变透明看不见、边框粗细不匀、换个浏览器就翻车。下面三段代码都是实测可用的写法，颜色先在<a href="/gradients">渐变生成器</a>里调好，再替换色值。</p>
+<h2>一、渐变文字：三件套缺一不可</h2>
+<pre><code>.gradient-text{
+  background:linear-gradient(90deg,#2563EB,#7C3AED);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}</code></pre>
+<p>原理是先把渐变铺成背景，再把背景裁剪成文字形状，最后把文字本身设透明，让背景透出来。少了 <code>color:transparent</code>，看到的是实色字压在渐变上；少了 <code>-webkit-</code> 前缀，Chrome 和 Safari 里裁剪不生效。两个都写，顺序别反。</p>
+<h3>兜底：不支持裁剪时别让字消失</h3>
+<pre><code>@supports not ((background-clip:text) or (-webkit-background-clip:text)){
+  .gradient-text{color:#2563EB;background:none}
+}</code></pre>
+<p>老浏览器不支持时退回纯色，字还在。选字、复制时渐变文字也能正常选中，不用担心。</p>
+<h2>二、渐变按钮：填充版最简单</h2>
+<pre><code>.btn-gradient{
+  background:linear-gradient(135deg,#2563EB,#7C3AED);
+  color:#fff;border:0;border-radius:10px;
+  padding:.7rem 1.4rem;font-weight:700;cursor:pointer;
+}
+.btn-gradient:hover{filter:brightness(1.08)}</code></pre>
+<p>悬停别换整套渐变，加一点亮度就够，动画也顺。按钮文字是白字，渐变两端都要查对比度：浅的那端最容易不达标，用<a href="/contrast">对比度检测</a>分别测两个端点色对白色，普通文字至少 4.5:1。</p>
+<h2>三、渐变边框按钮：两层背景法</h2>
+<pre><code>.btn-outline{
+  border:2px solid transparent;border-radius:10px;
+  background:
+    linear-gradient(#fff,#fff) padding-box,
+    linear-gradient(135deg,#2563EB,#7C3AED) border-box;
+  color:#1D4ED8;padding:.65rem 1.35rem;font-weight:700;
+}</code></pre>
+<p>窍门是两层背景：内层纯色只铺到 padding 区，外层渐变铺满 border 区，中间露出的那圈就是渐变边框。内层颜色要和页面背景一致，深色模式记得换成深色，否则会出现白框。圆角由 <code>border-radius</code> 控制，这个方法圆角不会缺口，比 <code>border-image</code> 省心。</p>
+<h2>调色顺序别反</h2>
+<ol>
+<li>在<a href="/gradients">渐变生成器</a>拖色标定角度，复制 <code>background</code> 那一行。</li>
+<li>粘进上面三段代码替换渐变部分，其余不动。</li>
+<li>文字和按钮场景查两端对比度，浅端不过就把浅端压深一档。</li>
+<li>真机看一眼：渐变在低端安卓屏上容易出现色带，中间加一个过渡色标能缓解。</li>
+</ol>
+<div class="cta"><h2>先调渐变，再复制代码</h2><p>拖色标、定角度、复制 CSS，粘进上面的三段代码就能用。</p><a class="btn" href="/gradients">打开渐变生成器</a><a class="btn alt" href="/contrast">查按钮对比度</a></div>
+<h2>常见问题</h2>
+<p><strong>渐变文字在 Safari 不显示？</strong>多半漏了 <code>-webkit-background-clip:text</code>，或父元素设了 <code>color</code> 覆盖。检查三件套齐全且写在同一选择器里。</p>
+<p><strong>渐变边框圆角有缺口？</strong>用上面的两层背景法，不要用 border-image，它和圆角天生不合。</p>
+<p><strong>渐变动画卡顿？</strong>不要直接动画 background 渐变本身，改动画 background-position 并把 background-size 放大到 200%。</p>
+
+</article>
+<footer>© 2026 Color Pallet — 免费的浏览器颜色工具：<a href="/">取色器</a>、<a href="/gradients">渐变</a>、<a href="/palettes">配色</a>、<a href="/contrast">对比度</a>、<a href="/blog">博客</a>。</footer>
+</body>
+</html>
