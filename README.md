@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://files.catbox.moe/o949te.png" alt="Color Pallet logo" width="60%">
+<img src="public/logo.svg" alt="Color Pallet logo" width="60%">
 
 # Color Pallet
 
@@ -13,9 +13,9 @@ Explore colors, build palettes and gradients, convert formats and check contrast
 [![Vite](https://img.shields.io/badge/Vite-7-black?style=flat-square&logo=vite)](https://vite.dev)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-black?style=flat-square&logo=tailwindcss)](https://tailwindcss.com)
 
-<div align="center"><a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FItz-Murali%2FColor-Pallet">
-  <img src="https://img.shields.io/badge/Deploy%20to%20Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Deploy to Vercel">
-</a><br><a href="https://github.com/Itz-Murali/Color-Pallet/issues">
+<div align="center"><a href="https://color.aixmb.cn/">
+  <img src="https://img.shields.io/badge/Open-color.aixmb.cn-000000?style=for-the-badge" alt="Open Color Pallet">
+</a><br><a href="https://github.com/aixmbcom/color-aixmb/issues">
   <img src="https://img.shields.io/badge/Report%20a%20Bug-D73A4A?style=for-the-badge&logo=github&logoColor=white" alt="Report a Bug">
 </a>
 &nbsp;
@@ -35,7 +35,7 @@ Explore colors, build palettes and gradients, convert formats and check contrast
 - [Getting started](#getting-started)
 - [Shareable URLs](#shareable-urls)
 - [Keyboard shortcuts](#keyboard-shortcuts)
-- [Deploy to Vercel](#deploy-to-vercel)
+- [Deploy](#deploy)
 - [Project structure](#project-structure)
 - [Architecture](#architecture)
 - [Privacy](#privacy)
@@ -74,8 +74,8 @@ There is no state-management or routing library: state is React state plus two s
 Requires Node.js 20.19+ or 22+.
 
 ```bash
-git clone https://github.com/Itz-Murali/Color-Pallet.git
-cd Color-Pallet
+git clone https://github.com/aixmbcom/color-aixmb.git
+cd color-aixmb
 npm install
 npm run dev
 ```
@@ -111,22 +111,9 @@ State is written to the query string without adding history entries.
 | `/` | Focus the color search (Explorer) |
 | Arrow keys | Move the picker or a gradient stop. Hold `Shift` for larger steps |
 
-## Deploy to Vercel
+## Deploy
 
-1. Push the repository to GitHub.
-2. In Vercel choose **Add New, Project** and import the repository.
-3. Keep the detected settings: framework **Vite**, build command `npm run build`, output directory `dist`.
-4. Deploy.
-
-From the command line:
-
-```bash
-npm i -g vercel
-vercel
-vercel --prod
-```
-
-`vercel.json` includes the single-page-app rewrite, long-lived caching for hashed assets and basic security headers. Other hosts work as long as unknown paths are rewritten to `index.html`.
+Production runs on Cloudflare Pages (project `color-aixmb`) connected to this repository: pushing to `main` builds with `npm run build` and publishes `dist/` to https://color.aixmb.cn/. Tool routes are prerendered to static HTML, articles and trust pages are static files under `public/`, and unknown paths return a real 404 (`public/404.html`) instead of the app shell.
 
 ## Project structure
 
@@ -161,28 +148,11 @@ public/          PWA manifest and service worker
 
 ## Privacy
 
-There is no backend, database, analytics or tracking, and colors never leave your device. The only network requests besides the app itself are the logo and creator images, which load from the URLs in `src/data/site.ts`. Every tool keeps working if they fail to load.
+There is no backend or database, and colors never leave your device. Saved colors, language and theme live in `localStorage`. Visit counting uses self-hosted Umami analytics in aggregate form; see https://color.aixmb.cn/privacy
 
 ## Creators
 
-<table width="100%">
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://random-images-anya.vercel.app/anya" width="260"><br><br>
-        <b>𝜜ɴყꫝㅤ𓆩💗𓆪</b><br><br>
-        <a href="https://github.com/itz-Anya">
-          <img src="https://img.shields.io/badge/GitHub-Itz--Anya-black?style=for-the-badge&logo=github">
-        </a>
-      </td>
-      <td align="center" width="50%">
-        <img src="https://itz-murali-images.vercel.app/api" width="260"><br><br>
-        <b>𝐌 𝐔 𝐑 𝚨 𝐋 𝐈 𓂃ִֶָ⋆.˚</b><br><br>
-        <a href="https://github.com/Itz-Murali">
-          <img src="https://img.shields.io/badge/GitHub-Itz--Murali-black?style=for-the-badge&logo=github">
-        </a>
-      </td>
-    </tr>
-  </table>
+Maintained by [AI星码](https://aixmb.com) (https://color.aixmb.cn/). Secondarily optimized and modified from the open-source Color Pallet project by Itz-Murali, released under the MIT license; see [LICENSE](LICENSE).
 
 ## Contributing
 
