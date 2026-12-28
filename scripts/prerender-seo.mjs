@@ -11,7 +11,7 @@ const dist = join(root, 'dist')
 const SITE = 'https://color.aixmb.cn'
 const UPDATED = '2026-12-28'
 
-const nav = `<nav aria-label="Color tools"><a href="/">Color picker</a> · <a href="/gradients">Gradient generator</a> · <a href="/palettes">Palette generator</a> · <a href="/contrast">Contrast checker</a> · <a href="/blog">Color blog</a></nav>`
+const nav = `<nav aria-label="Color tools"><a href="/">Color picker</a> · <a href="/gradients">Gradient generator</a> · <a href="/palettes">Palette generator</a> · <a href="/contrast">Contrast checker</a> · <a href="/blog">Color blog</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/contact">Contact</a> · <a href="/cookies">Cookies</a></nav>`
 
 const routes = [
   {
