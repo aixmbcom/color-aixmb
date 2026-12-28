@@ -15,6 +15,24 @@ export interface BlogPost {
  */
 export const BLOG_POSTS: readonly BlogPost[] = [
   {
+    slug: 'hex-to-rgba-transparency',
+    langs: ['zh', 'en'],
+    title: {
+      en: 'HEX to RGBA: Add Transparency to Any Color (With Alpha Table)',
+      zh: 'HEX 怎么加透明度？转 RGBA 和 8 位色值一次说清',
+      ru: 'HEX to RGBA: Add Transparency to Any Color (With Alpha Table)',
+      ja: 'HEX to RGBA: Add Transparency to Any Color (With Alpha Table)',
+      ko: 'HEX to RGBA: Add Transparency to Any Color (With Alpha Table)',
+    },
+    description: {
+      en: 'Turn #2563EB into rgba(37, 99, 235, 0.5) or #2563EB80 for overlays, badges and shadows. Alpha table, opacity trap, and contrast warning included.',
+      zh: '红色 #E63946 做浅底角标、黑色遮罩、卡片阴影都要加透明度。RGBA 写法、透明度对照表、opacity 坑和安卓顺序提醒，一篇说清。',
+      ru: 'Turn #2563EB into rgba(37, 99, 235, 0.5) or #2563EB80 for overlays, badges and shadows. Alpha table, opacity trap, and contrast warning included.',
+      ja: 'Turn #2563EB into rgba(37, 99, 235, 0.5) or #2563EB80 for overlays, badges and shadows. Alpha table, opacity trap, and contrast warning included.',
+      ko: 'Turn #2563EB into rgba(37, 99, 235, 0.5) or #2563EB80 for overlays, badges and shadows. Alpha table, opacity trap, and contrast warning included.',
+    },
+  },
+  {
     slug: 'ppt-color-scheme-60-30-10',
     langs: ['zh', 'en'],
     title: {

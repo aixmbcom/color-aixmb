@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HEX to RGBA: Add Transparency to Any Color (With Alpha Table) | Color Pallet</title>
+<meta name="description" content="Turn #2563EB into rgba(37, 99, 235, 0.5) or #2563EB80 for overlays, badges and shadows. Alpha table, opacity trap, and contrast warning included.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HEX to RGBA: Add Transparency to Any Color (With Alpha Table)">
+<meta property="og:description" content="Turn #2563EB into rgba(37, 99, 235, 0.5) or #2563EB80 for overlays, badges and shadows. Alpha table, opacity trap, and contrast warning included.">
+<meta property="og:url" content="https://color.aixmb.cn/blog/en/hex-to-rgba-transparency.html">
+<meta property="og:image" content="https://color.aixmb.cn/og.png">
+<link rel="canonical" href="https://color.aixmb.cn/blog/en/hex-to-rgba-transparency.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/hex-to-rgba-transparency.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/hex-to-rgba-transparency.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/hex-to-rgba-transparency.html">
+<link rel="icon" href="/favicon.svg">
+<script defer src="https://umami.aixmb.cn/script.js" data-website-id="600fe691-8234-4925-88ef-d33a264c0664"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "HEX to RGBA: Add Transparency to Any Color (With Alpha Table)", "description": "Turn #2563EB into rgba(37, 99, 235, 0.5) or #2563EB80 for overlays, badges and shadows. Alpha table, opacity trap, and contrast warning included.", "inLanguage": "en", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "mainEntityOfPage": "https://color.aixmb.cn/blog/en/hex-to-rgba-transparency.html", "author": {"@type": "Organization", "name": "Color Pallet"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is #2563EB at 50% opacity?", "acceptedAnswer": {"@type": "Answer", "text": "rgba(37, 99, 235, 0.5), or #2563EB80 in 8-digit HEX (80 = 128/255, about 0.502)."}}, {"@type": "Question", "name": "Why does 50% become 80 in HEX alpha?", "acceptedAnswer": {"@type": "Answer", "text": "The alpha pair counts 0 to 255, not 0 to 100. Half of 255 is about 128, and 128 in base 16 is 80."}}]}]}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Hiragino Sans','Noto Sans',sans-serif;line-height:1.9;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}h1{font-size:1.6rem;line-height:1.35;margin:.75rem 0 .5rem}h2{font-size:1.2rem;margin:2rem 0 .6rem}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em;word-break:break-all}pre{background:#18181b;color:#f4f4f5;border-radius:10px;padding:1rem;overflow-x:auto;margin:0 0 1rem;line-height:1.6}pre code{background:none;color:inherit;padding:0}.tbl{overflow-x:auto;margin:0 0 1rem}table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{border:1px solid #e4e4e7;padding:.5rem .6rem;text-align:left;white-space:nowrap}th{background:#f4f4f5}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem;margin-bottom:.4rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem;line-height:2}.sw{display:inline-block;width:.9em;height:.9em;border-radius:3px;vertical-align:-.1em;margin-right:.3em;border:1px solid #d4d4d8}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a> · <a href="/blog">Blog</a> · <a href="/blog/zh/hex-to-rgba-transparency.html">中文版</a></header>
+<article>
+<h1>HEX to RGBA: Add Transparency to Any Color (With Alpha Table)</h1>
+<p class="meta">Color guide · Published December 28, 2026 · Updated December 28, 2026</p>
+<p>A designer hands you a brand blue, <code>#2563EB</code>. Then the design asks for that same blue at half strength over a photo, as a pale badge background, and as a soft shadow. You do not need three new colors. You need the same color with an alpha value — how solid it is, from 0 (invisible) to 1 (fully solid). That is the whole job of converting HEX to RGBA.</p>
+<h2>The 10-second conversion</h2>
+<p>Split the HEX code into three pairs. Each pair is one channel written in base 16: <code>25</code> = 37 red, <code>63</code> = 99 green, <code>EB</code> = 235 blue. So <code>#2563EB</code> is <code>rgb(37, 99, 235)</code>. Add your opacity as a fourth number and you have RGBA:</p>
+<pre><code>rgba(37, 99, 235, 0.5)   /* same blue, 50% solid */
+rgb(37 99 235 / 50%)     /* modern CSS syntax, same result */
+#2563EB80                /* 8-digit HEX, alpha pair at the end */</code></pre>
+<p>On this site you never do the base-16 math by hand: paste the HEX value into the <a href="/">color picker</a>, drag the Alpha slider, and copy the RGBA row or the 8-digit HEX row from the inspector. Both update together, so you can check one against the other before pasting into CSS.</p>
+<h2>Alpha table: percent, rgba() value and HEX pair</h2>
+<p>The HEX alpha pair is just the percentage scaled to 0–255 and written in base 16. 50% is 128 out of 255, which is <code>80</code> — that is why <code>#2563EB80</code> is almost, but not exactly, half transparent (128/255 = 0.502). Keep this table next to your stylesheet and most conversions become lookup instead of arithmetic:</p>
+<div class="tbl"><table><tr><th>Opacity</th><th>rgba() alpha</th><th>HEX pair</th><th>Typical use</th></tr>
+<tr><td>90%</td><td>0.9</td><td>E6</td><td>Nearly solid panel over a photo</td></tr>
+<tr><td>80%</td><td>0.8</td><td>CC</td><td>Sticky header background</td></tr>
+<tr><td>60%</td><td>0.6</td><td>99</td><td>Dark overlay behind a dialog</td></tr>
+<tr><td>50%</td><td>0.5</td><td>80</td><td>Half-strength brand color</td></tr>
+<tr><td>40%</td><td>0.4</td><td>66</td><td>Disabled-looking button fill</td></tr>
+<tr><td>25%</td><td>0.25</td><td>40</td><td>Selected-row highlight</td></tr>
+<tr><td>20%</td><td>0.2</td><td>33</td><td>Border tinted with brand color</td></tr>
+<tr><td>15%</td><td>0.15</td><td>26</td><td>Badge or tag background</td></tr>
+<tr><td>10%</td><td>0.1</td><td>1A</td><td>Hover wash on a card</td></tr>
+<tr><td>5%</td><td>0.05</td><td>0D</td><td>Barely-there section background</td></tr></table></div>
+<h2>Three places this actually gets used</h2>
+<h3>1. A photo overlay that keeps text readable</h3>
+<pre><code>.hero::after { background: rgba(0, 0, 0, 0.6); }</code></pre>
+<p>Black at 60% darkens whatever photo sits underneath without hiding it. If white headline text still struggles, raise the alpha to 0.7 before reaching for a text shadow — the overlay is doing the real work.</p>
+<h3>2. A badge background from the brand color</h3>
+<pre><code>.badge { background: rgba(37, 99, 235, 0.12); color: #2563EB; }</code></pre>
+<p>Twelve percent of the brand blue on white reads as a pale blue chip, and because it is derived from the same HEX value, rebranding later means changing one color, not hunting down a separate light-blue hex someone eyeballed.</p>
+<h3>3. A shadow that matches the page, not pure gray</h3>
+<pre><code>.card { box-shadow: 0 12px 32px rgba(15, 23, 42, 0.18); }</code></pre>
+<p>A slate-tinted shadow at 18% looks softer than flat gray because it borrows the hue of your text color. Shadows are almost always RGBA for exactly this reason.</p>
+<h2>The opacity trap</h2>
+<p>CSS also has an <code>opacity</code> property, and it is not interchangeable with RGBA. <code>opacity: 0.5</code> fades the whole element — background, text, borders, children, everything. <code>background: rgba(37, 99, 235, 0.5)</code> fades only that background, so the label on top stays fully solid. If your button text looks washed out, this mix-up is usually why.</p>
+<h2>Contrast: transparent colors have no fixed ratio</h2>
+<p>A semi-transparent color changes depending on what is behind it, so it has no single contrast ratio. Before checking readability, flatten it against the real background: each resulting channel is <em>foreground × alpha + background × (1 − alpha)</em>. Black text at 60% on white flattens to about <code>#666666</code>, which is roughly 5.7:1 — fine for body text. The same 60% black over a mid-gray photo can drop below the 4.5:1 floor, which is why overlays need the worst-case spot tested, not the average. Flatten first, then run the result through the <a href="/contrast">contrast checker</a>.</p>
+<h2>Which form should you paste?</h2>
+<ul>
+<li><strong>rgba()</strong> when a human will tweak the opacity later — 0.12 is easier to reason about than 1F.</li>
+<li><strong>8-digit HEX</strong> when a design tool or token file wants one compact value, e.g. <code>#2563EB1F</code>.</li>
+<li><strong>Modern <code>rgb(37 99 235 / 12%)</code></strong> when your CSS already stores channels in a variable: <code>rgb(var(--brand-rgb) / 0.12)</code> lets one variable serve every strength.</li>
+</ul>
+<p>One warning for app work: Android writes alpha first (<code>#AARRGGBB</code>), CSS writes it last (<code>#RRGGBBAA</code>). Copying an 8-digit value between the two without swapping ends produces a completely different color.</p>
+<div class="cta"><h2>Convert your color now</h2><p>Paste a HEX value, drag the Alpha slider, copy RGBA or 8-digit HEX.</p><a class="btn" href="/">Open color picker</a><a class="btn alt" href="/blog/en/hex-rgb-hsl-converter.html">HEX / RGB / HSL basics</a></div>
+<h2>FAQ</h2>
+<p><strong>What is #2563EB at 50% opacity?</strong> <code>rgba(37, 99, 235, 0.5)</code>, or <code>#2563EB80</code> in 8-digit HEX (80 = 128/255 ≈ 0.502).</p>
+<p><strong>Why does 50% become 80 and not 50 in HEX?</strong> The alpha pair counts 0–255, not 0–100. Half of 255 is about 128, and 128 in base 16 is 80.</p>
+<p><strong>Is rgba() still supported, or must I use rgb() with a slash?</strong> Both work in every current browser; they are aliases. Use whichever your codebase already uses.</p>
+
+</article>
+<footer>© 2026 Color Pallet by <a href="https://aixmb.com">AI星码</a> — free browser color tools: <a href="/">picker</a>, <a href="/gradients">gradients</a>, <a href="/palettes">palettes</a>, <a href="/contrast">contrast</a>, <a href="/blog">blog</a>.<br><a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/contact">Contact</a> · <a href="/cookies">Cookies</a></footer>
+</body>
+</html>

@@ -77,6 +77,20 @@ export function Footer() {
           </section>
         </div>
 
+        <nav aria-label="About and legal" className="flex flex-wrap gap-x-4 gap-y-1 border-t py-3">
+          {[
+            { label: t.footer.about, href: '/about' },
+            { label: t.footer.privacy, href: '/privacy' },
+            { label: t.footer.terms, href: '/terms' },
+            { label: t.footer.contact, href: '/contact' },
+            { label: t.footer.cookies, href: '/cookies' },
+          ].map((link) => (
+            <a key={link.href} href={link.href} className={linkClass}>
+              {link.label}
+            </a>
+          ))}
+        </nav>
+
         <div className="flex flex-col gap-1 border-t py-4 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>{t.footer.copyright(new Date().getFullYear(), SITE.name)}</p>
           <p>

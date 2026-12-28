@@ -9,3 +9,6 @@
 - PPT配色60-30-10实操: https://color.aixmb.cn/blog/zh/ppt-color-scheme-60-30-10.html
 - CSS渐变文字和渐变按钮代码: https://color.aixmb.cn/blog/zh/css-gradient-text-button.html
 - 网页文字对比度4.5:1调合格: https://color.aixmb.cn/blog/zh/fix-text-contrast-4-5.html
+- HEX加透明度转RGBA对照表: https://color.aixmb.cn/blog/zh/hex-to-rgba-transparency.html
+- HEX to RGBA transparency guide: https://color.aixmb.cn/blog/en/hex-to-rgba-transparency.html
+- About/Privacy/Terms/Contact/Cookies: https://color.aixmb.cn/about https://color.aixmb.cn/privacy https://color.aixmb.cn/terms https://color.aixmb.cn/contact https://color.aixmb.cn/cookies

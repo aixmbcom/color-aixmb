@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HEX 怎么加透明度？转 RGBA 和 8 位色值一次说清 | Color Pallet</title>
+<meta name="description" content="红色 #E63946 做浅底角标、黑色遮罩、卡片阴影都要加透明度。RGBA 写法、透明度对照表、opacity 坑和安卓顺序提醒，一篇说清。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HEX 怎么加透明度？转 RGBA 和 8 位色值一次说清">
+<meta property="og:description" content="红色 #E63946 做浅底角标、黑色遮罩、卡片阴影都要加透明度。RGBA 写法、透明度对照表、opacity 坑和安卓顺序提醒，一篇说清。">
+<meta property="og:url" content="https://color.aixmb.cn/blog/zh/hex-to-rgba-transparency.html">
+<meta property="og:image" content="https://color.aixmb.cn/og.png">
+<link rel="canonical" href="https://color.aixmb.cn/blog/zh/hex-to-rgba-transparency.html">
+<link rel="alternate" hreflang="en" href="https://color.aixmb.cn/blog/en/hex-to-rgba-transparency.html">
+<link rel="alternate" hreflang="zh-CN" href="https://color.aixmb.cn/blog/zh/hex-to-rgba-transparency.html">
+<link rel="alternate" hreflang="x-default" href="https://color.aixmb.cn/blog/en/hex-to-rgba-transparency.html">
+<link rel="icon" href="/favicon.svg">
+<script defer src="https://umami.aixmb.cn/script.js" data-website-id="600fe691-8234-4925-88ef-d33a264c0664"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "HEX 怎么加透明度？转 RGBA 和 8 位色值一次说清", "description": "红色 #E63946 做浅底角标、黑色遮罩、卡片阴影都要加透明度。RGBA 写法、透明度对照表、opacity 坑和安卓顺序提醒，一篇说清。", "inLanguage": "zh-CN", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "mainEntityOfPage": "https://color.aixmb.cn/blog/zh/hex-to-rgba-transparency.html", "author": {"@type": "Organization", "name": "Color Pallet"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "#00000080 是什么颜色？", "acceptedAnswer": {"@type": "Answer", "text": "黑色 50% 透明，常用来做弹窗遮罩。最后的 80 表示 128/255，约等于一半。"}}, {"@type": "Question", "name": "为什么 50% 在 HEX 里写成 80？", "acceptedAnswer": {"@type": "Answer", "text": "后两位是 0–255 的十六进制计数，255 的一半约 128，十六进制写作 80。"}}]}]}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Hiragino Sans','Noto Sans',sans-serif;line-height:1.9;color:#18181b;background:#fafafa;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem}header a{color:#71717a;text-decoration:none;font-weight:600;font-size:.9rem}h1{font-size:1.6rem;line-height:1.35;margin:.75rem 0 .5rem}h2{font-size:1.2rem;margin:2rem 0 .6rem}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}p{margin:0 0 1rem}ul,ol{margin:0 0 1rem 1.4rem}li{margin-bottom:.4rem}code{background:#e9e9ec;border-radius:4px;padding:.1rem .35rem;font-size:.9em;word-break:break-all}pre{background:#18181b;color:#f4f4f5;border-radius:10px;padding:1rem;overflow-x:auto;margin:0 0 1rem;line-height:1.6}pre code{background:none;color:inherit;padding:0}.tbl{overflow-x:auto;margin:0 0 1rem}table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{border:1px solid #e4e4e7;padding:.5rem .6rem;text-align:left;white-space:nowrap}th{background:#f4f4f5}.meta{color:#71717a;font-size:.85rem;margin-bottom:1.5rem}.cta{background:#18181b;color:#fff;border-radius:12px;padding:1.4rem 1.5rem;margin:2rem 0}.cta p{color:#d4d4d8;margin:.25rem 0 .9rem;font-size:.92rem}.cta h2{margin:0 0 .35rem;color:#fff}.cta a.btn{display:inline-block;background:#fff;color:#18181b;font-weight:700;padding:.55rem 1.1rem;border-radius:8px;text-decoration:none;margin-right:.5rem;margin-bottom:.4rem}.cta a.alt{background:transparent;color:#fff;border:1px solid #52525b}a{text-decoration:underline;text-underline-offset:2px}footer{margin-top:3rem;border-top:1px solid #e4e4e7;padding-top:1rem;color:#71717a;font-size:.85rem;line-height:2}.sw{display:inline-block;width:.9em;height:.9em;border-radius:3px;vertical-align:-.1em;margin-right:.3em;border:1px solid #d4d4d8}</style>
+</head>
+<body>
+<header><a href="/">← Color Pallet</a> · <a href="/blog">博客</a> · <a href="/blog/en/hex-to-rgba-transparency.html">English</a></header>
+<article>
+<h1>HEX 怎么加透明度？转 RGBA 和 8 位色值一次说清</h1>
+<p class="meta">配色指南 · 发布于 2026年12月28日 · 更新于 2026年12月28日</p>
+<p>做页面时经常遇到这种情况：主色定好了是红色 <code>#E63946</code>，但角标底色想要同色系的浅红，弹窗后面想要一层半透明黑遮罩，卡片阴影想要淡淡的一层。这些都不用重新挑颜色，只要给原色加一个“透明度”就行。透明度在代码里叫 alpha，取值 0 到 1：0 是完全看不见，1 是完全不透明。</p>
+<h2>先看一个完整例子</h2>
+<p><code>#E63946</code> 拆成三段：<code>E6</code>=230（红）、<code>39</code>=57（绿）、<code>46</code>=70（蓝）。所以它等于 <code>rgb(230, 57, 70)</code>。想要 15% 浓度的浅红底，就在后面补上透明度：</p>
+<pre><code>background: rgba(230, 57, 70, 0.15);  /* 浅红角标底 */
+color: #E63946;                        /* 文字保持原色，不透明 */</code></pre>
+<p>不想手算也没关系：打开本站<a href="/">取色器</a>，粘贴 HEX 色值，拖动透明度滑杆，右侧会同时显示 RGBA 和 8 位 HEX 两种写法，点一下就能复制。</p>
+<h2>两种写法，选哪种</h2>
+<ul>
+<li><strong>RGBA 写法</strong> <code>rgba(230, 57, 70, 0.15)</code>：透明度是小数，一眼能看懂是 15%，以后改浓度也方便。写 CSS 时优先用这个。</li>
+<li><strong>8 位 HEX 写法</strong> <code>#E6394626</code>：在 6 位色值后面再加两位表示透明度，<code>26</code> 约等于 15%。设计稿、色值表里常见这种写法，复制时别漏掉最后两位，漏了就变成不透明的实色。</li>
+</ul>
+<h2>透明度对照表（贴在手边查）</h2>
+<p>8 位 HEX 最后两位不是百分比，而是把百分比换算成 0–255 再写成十六进制。比如 50% 是 255 的一半，约 128，十六进制就是 <code>80</code>，所以半透明黑遮罩常写 <code>#00000080</code>。常用档位如下：</p>
+<div class="tbl"><table><tr><th>浓度</th><th>RGBA 小数</th><th>HEX 后两位</th><th>常见用途</th></tr>
+<tr><td>80%</td><td>0.8</td><td>CC</td><td>吸顶导航栏底色</td></tr>
+<tr><td>60%</td><td>0.6</td><td>99</td><td>弹窗遮罩（偏深）</td></tr>
+<tr><td>50%</td><td>0.5</td><td>80</td><td>半透明遮罩</td></tr>
+<tr><td>30%</td><td>0.3</td><td>4D</td><td>图片上的文字衬底</td></tr>
+<tr><td>20%</td><td>0.2</td><td>33</td><td>同色系描边</td></tr>
+<tr><td>15%</td><td>0.15</td><td>26</td><td>角标、标签浅底</td></tr>
+<tr><td>10%</td><td>0.1</td><td>1A</td><td>列表选中行高亮</td></tr>
+<tr><td>5%</td><td>0.05</td><td>0D</td><td>区块极浅背景</td></tr></table></div>
+<h2>三个最常见的用法</h2>
+<h3>弹窗遮罩</h3>
+<pre><code>.mask { background: rgba(0, 0, 0, 0.5); }</code></pre>
+<p>黑色 50% 是最稳妥的起点：后面的页面还看得见轮廓，弹窗又足够突出。觉得太淡就升到 0.6，太闷就降到 0.4。</p>
+<h3>卡片阴影</h3>
+<pre><code>.card { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); }</code></pre>
+<p>阴影几乎都用带透明度的颜色，这样它压在任何背景上都自然。直接用实色灰做阴影，换个背景色就会显得脏。</p>
+<h3>按钮的禁用和悬停状态</h3>
+<p>主按钮 <code>#E63946</code>，禁用状态可以降到 40% 浓度 <code>rgba(230, 57, 70, 0.4)</code>，不用再单独定一个灰红色。悬停时反过来，把浅底从 10% 提到 15%，变化细腻又统一。</p>
+<h2>最容易踩的坑：opacity 不是一回事</h2>
+<p>CSS 里还有个 <code>opacity: 0.5</code>，它会把整个元素连同里面的文字一起变淡。做角标时如果用了 opacity，红底变浅了，红字也跟着变浅，看起来发虚。只想让背景半透明、文字保持实色，就必须用 RGBA 写背景，不要用 opacity。这是新手问得最多的一类“为什么我的字变淡了”。</p>
+<h2>半透明文字要小心看不清</h2>
+<p>半透明颜色压在不同背景上，最终看到的颜色不一样，所以没有固定的对比度。比如 60% 黑字压在白底上，实际约等于 <code>#666666</code>，对比度约 5.7:1，正文够用；同样的字压在照片的灰色区域上，可能就掉到 4.5:1 以下。拿不准时，先把半透明色和背景色合成一个实色，再用<a href="/contrast">对比度检测</a>验一遍，别凭感觉。</p>
+<h2>安卓和 CSS 的顺序正好相反</h2>
+<p>给安卓写色值时注意：安卓是透明度在前 <code>#80E63946</code>（AARRGGBB），CSS 是透明度在后 <code>#E6394680</code>（RRGGBBAA）。两边直接复制 8 位色值不调顺序，颜色会完全变样，而且不容易一眼看出来。</p>
+<div class="cta"><h2>现在就换算你的颜色</h2><p>粘贴 HEX，拖透明度滑杆，复制 RGBA 或 8 位 HEX。</p><a class="btn" href="/">打开取色器</a><a class="btn alt" href="/blog/zh/hex-rgb-hsl-converter.html">先看 HEX/RGB/HSL 基础</a></div>
+<h2>常见问题</h2>
+<p><strong>#00000080 是什么颜色？</strong>黑色 50% 透明，常用来做弹窗遮罩。最后的 80 表示 128/255，约等于一半。</p>
+<p><strong>为什么 50% 在 HEX 里写成 80？</strong>因为后两位是 0–255 的十六进制计数，255 的一半约 128，十六进制写作 80。</p>
+<p><strong>浅底角标一般用多少浓度？</strong>10%–15% 最常见，再深文字就容易和底色打架。</p>
+
+</article>
+<footer>© 2026 Color Pallet · <a href="https://aixmb.com">AI星码</a> — 免费浏览器颜色工具：<a href="/">取色器</a>、<a href="/gradients">渐变</a>、<a href="/palettes">配色</a>、<a href="/contrast">对比度</a>、<a href="/blog">博客</a>。<br><a href="/about">About 关于</a> · <a href="/privacy">Privacy 隐私</a> · <a href="/terms">Terms 条款</a> · <a href="/contact">Contact 联系</a> · <a href="/cookies">Cookies</a></footer>
+</body>
+</html>

@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dist = join(root, 'dist')
 const SITE = 'https://color.aixmb.cn'
-const UPDATED = '2026-12-25'
+const UPDATED = '2026-12-28'
 
 const nav = `<nav aria-label="Color tools"><a href="/">Color picker</a> · <a href="/gradients">Gradient generator</a> · <a href="/palettes">Palette generator</a> · <a href="/contrast">Contrast checker</a> · <a href="/blog">Color blog</a></nav>`
 
@@ -102,10 +102,10 @@ const routes = [
       'Practical color guides in five languages: picking colors, HEX/RGB/HSL conversion, palettes, CSS gradients and WCAG contrast, each linked to a free tool to try.',
     h1: 'Color blog: guides and tutorials',
     body: `
-<p>Short, practical guides that pair with the free tools on this site. Learn how to use an <a href="/blog/en/online-color-picker.html">online color picker</a>, convert between <a href="/blog/en/hex-rgb-hsl-converter.html">HEX, RGB and HSL</a>, generate a <a href="/blog/en/color-palette-generator.html">color palette</a>, write <a href="/blog/en/css-gradient-generator.html">CSS gradients</a>, and check <a href="/blog/en/contrast-checker-wcag.html">WCAG contrast</a> before publishing a design.</p>
+<p>Short, practical guides that pair with the free tools on this site. Learn how to use an <a href="/blog/en/online-color-picker.html">online color picker</a>, convert between <a href="/blog/en/hex-rgb-hsl-converter.html">HEX, RGB and HSL</a>, generate a <a href="/blog/en/color-palette-generator.html">color palette</a>, write <a href="/blog/en/css-gradient-generator.html">CSS gradients</a>, and check <a href="/blog/en/contrast-checker-wcag.html">WCAG contrast</a>, and add <a href="/blog/en/hex-to-rgba-transparency.html">transparency with HEX to RGBA</a> for overlays, badges and shadows before publishing a design.</p>
 <p>There are also guides on complementary colors, brand color palettes, website color schemes, color-blind friendly design and color trends. Every article is available in English, Chinese, Russian, Japanese and Korean, and links back to the matching tool so you can try each technique immediately.</p>
 <h2 lang="zh-CN">配色知识博客</h2>
-<p lang="zh-CN">这里有配合本站工具使用的配色教程：<a href="/blog/zh/online-color-picker.html">在线取色器怎么用</a>、<a href="/blog/zh/hex-rgb-hsl-converter.html">HEX、RGB、HSL 怎么互转</a>、<a href="/blog/zh/color-palette-generator.html">配色方案怎么生成</a>、<a href="/blog/zh/css-gradient-generator.html">CSS 渐变怎么写</a>、<a href="/blog/zh/contrast-checker-wcag.html">对比度怎么达标</a>，还有互补色、品牌配色、网站配色和色盲友好设计。每篇文章都有中文、英文、俄文、日文和韩文版，读完可以直接打开对应工具上手试。</p>`,
+<p lang="zh-CN">这里有配合本站工具使用的配色教程：<a href="/blog/zh/online-color-picker.html">在线取色器怎么用</a>、<a href="/blog/zh/hex-rgb-hsl-converter.html">HEX、RGB、HSL 怎么互转</a>、<a href="/blog/zh/color-palette-generator.html">配色方案怎么生成</a>、<a href="/blog/zh/css-gradient-generator.html">CSS 渐变怎么写</a>、<a href="/blog/zh/contrast-checker-wcag.html">对比度怎么达标</a>、<a href="/blog/zh/hex-to-rgba-transparency.html">HEX 怎么加透明度转 RGBA</a>，还有互补色、品牌配色、网站配色和色盲友好设计。每篇文章都有中文、英文、俄文、日文和韩文版，读完可以直接打开对应工具上手试。</p>`,
     faq: [
       ['What topics does the color blog cover?', 'Color picking, HEX/RGB/HSL conversion, palette generation, CSS gradients, WCAG contrast, complementary colors, brand palettes and color-blind friendly design.'],
       ['配色博客有哪些文章？', '有取色器、色值转换、配色方案、渐变色、对比度、互补色、品牌配色和色盲友好设计等教程，每篇都有五种语言版本。'],
