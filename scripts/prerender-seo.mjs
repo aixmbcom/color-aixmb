@@ -111,6 +111,20 @@ const routes = [
       ['配色博客有哪些文章？', '有取色器、色值转换、配色方案、渐变色、对比度、互补色、品牌配色和色盲友好设计等教程，每篇都有五种语言版本。'],
     ],
   },
+  {
+    path: '/saved',
+    noindex: true,
+    title: 'Saved Colors — Color Pallet',
+    description:
+      'Colors and palettes you saved in this browser. Stored locally on your device, no account needed.',
+    h1: 'Saved colors',
+    body: `
+<p>Colors you save in the <a href="/">color picker</a> are stored in this browser only and listed here. Nothing is uploaded and no account is needed; clearing your browser site data removes them.</p>
+<p lang="zh-CN">你在<a href="/">取色器</a>里保存的颜色只存在当前浏览器中，会显示在这里。不会上传，也无需注册；清除浏览器站点数据后会被删除。</p>`,
+    faq: [
+      ['Where are my saved colors stored?', 'In your browser local storage on this device only. They are not uploaded to a server.'],
+    ],
+  },
 ]
 
 const shell = readFileSync(join(dist, 'index.html'), 'utf8')
@@ -155,6 +169,7 @@ for (const r of routes) {
     `<meta name="twitter:description" content="${esc(r.description)}" />`,
   )
 
+  if (r.noindex) html = html.replace('</head>', '<meta name="robots" content="noindex" /></head>')
   const faqLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',

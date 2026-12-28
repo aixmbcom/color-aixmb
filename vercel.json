@@ -22,7 +22,7 @@
     },
     {
       "source": "/saved",
-      "destination": "/index.html"
+      "destination": "/saved/index.html"
     }
   ],
   "headers": [
