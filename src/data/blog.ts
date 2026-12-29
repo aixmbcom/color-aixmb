@@ -6,14 +6,14 @@ export interface BlogPost {
   date: string
   title: Record<Locale, string>
   description: Record<Locale, string>
-  /** 有静态文章页的语言；缺省为五语全有。无译文时列表回退英文版，不跳 404。 */
+  /** 有静态文章页的语言；缺省为五语全有。无译文的语言列表不展示该篇，绝不拿英文版冒充。 */
   langs?: readonly Locale[]
 }
 
 /**
  * 博客文章元数据。文章本体是 public/blog/{lang}/{slug}.html 的静态页
  * （构建时原样部署，便于各搜索引擎直接抓取正文）。
- * 展示时按 date 倒序（最新在最上面），同日保持此处顺序。
+ * 展示时按 date 倒序（最新在最上面），同日保持此处顺序；只展示当前语言有译文的文章。
  */
 export const BLOG_POSTS: readonly BlogPost[] = [
   {
