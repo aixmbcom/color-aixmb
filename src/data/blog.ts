@@ -2,6 +2,8 @@ import type { Locale } from '@/i18n'
 
 export interface BlogPost {
   slug: string
+  /** 发布日期 YYYY-MM-DD，必须与静态页 datePublished 一致；列表按此倒序，最新在最上面。 */
+  date: string
   title: Record<Locale, string>
   description: Record<Locale, string>
   /** 有静态文章页的语言；缺省为五语全有。无译文时列表回退英文版，不跳 404。 */
@@ -11,11 +13,12 @@ export interface BlogPost {
 /**
  * 博客文章元数据。文章本体是 public/blog/{lang}/{slug}.html 的静态页
  * （构建时原样部署，便于各搜索引擎直接抓取正文）。
- * 列表顺序即展示顺序。
+ * 展示时按 date 倒序（最新在最上面），同日保持此处顺序。
  */
 export const BLOG_POSTS: readonly BlogPost[] = [
   {
     slug: 'hex-to-rgba-transparency',
+    date: '2026-12-28',
     langs: ['zh', 'en'],
     title: {
       en: 'HEX to RGBA: Add Transparency to Any Color (With Alpha Table)',
@@ -34,6 +37,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   {
     slug: 'ppt-color-scheme-60-30-10',
+    date: '2026-12-25',
     langs: ['zh', 'en'],
     title: {
       en: 'Why Your Slides Look Cheap: The 60-30-10 Color Rule in Practice',
@@ -52,6 +56,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   {
     slug: 'css-gradient-text-button',
+    date: '2026-12-25',
     langs: ['zh', 'en'],
     title: {
       en: 'CSS Gradient Text and Gradient Buttons: Copy-Paste Code',
@@ -70,6 +75,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   {
     slug: 'fix-text-contrast-4-5',
+    date: '2026-12-25',
     langs: ['zh', 'en'],
     title: {
       en: 'Text Hard to Read? Fix Contrast to 4.5:1 Step by Step',
@@ -88,6 +94,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   {
     slug: 'online-color-picker',
+    date: '2026-10-11',
     title: {
       en: 'Free Online Color Picker — Get HEX, RGB & HSL Codes Instantly',
       zh: '在线取色器 — 免费拾取颜色并获取 HEX/RGB/HSL 色值',
@@ -105,6 +112,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   {
     slug: 'color-palette-generator',
+    date: '2026-10-11',
     title: {
       en: 'Color Palette Generator — Build Beautiful Color Schemes Online',
       zh: '配色方案生成器 — 一键生成好看的搭配色板',
@@ -122,6 +130,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   {
     slug: 'css-gradient-generator',
+    date: '2026-10-11',
     title: {
       en: 'CSS Gradient Generator — Linear, Radial & Conic Gradients Online',
       zh: 'CSS 渐变生成器 — 在线制作线性/径向/锥形渐变代码',
@@ -139,6 +148,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   {
     slug: 'contrast-checker-wcag',
+    date: '2026-10-11',
     title: {
       en: 'WCAG Contrast Checker — Test Color Accessibility (AA & AAA)',
       zh: '对比度检测 — WCAG 无障碍配色检查工具（AA/AAA）',
@@ -156,6 +166,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   {
     slug: 'hex-rgb-hsl-converter',
+    date: '2026-10-11',
     title: {
       en: 'HEX to RGB & HSL Converter — Convert Any Color Code Online',
       zh: 'HEX/RGB/HSL 颜色转换 — 在线颜色代码互转工具',
@@ -173,6 +184,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   {
     slug: 'website-color-schemes',
+    date: '2026-10-11',
     title: {
       en: 'How to Choose Color Schemes for Websites (With Free Tools)',
       zh: '网页配色怎么选 — 网站配色方案实用指南',
@@ -190,6 +202,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   {
     slug: 'brand-color-palette',
+    date: '2026-10-11',
     title: {
       en: 'How to Build a Brand Color Palette That Sticks',
       zh: '品牌配色怎么定 — 打造让人记住的品牌色板',
@@ -207,6 +220,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   {
     slug: 'complementary-colors',
+    date: '2026-10-11',
     title: {
       en: 'Complementary Colors Explained — Color Theory for Beginners',
       zh: '互补色是什么 — 零基础色彩理论入门',
@@ -224,6 +238,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   {
     slug: 'color-blind-friendly-design',
+    date: '2026-10-11',
     title: {
       en: 'Color Blind Friendly Design — Accessible Color Choices That Work',
       zh: '色盲友好设计 — 让 8% 的用户也能看清你的界面',
@@ -241,6 +256,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   {
     slug: 'color-trends-2026',
+    date: '2026-10-11',
     title: {
       en: 'Color Trends 2026 — Palettes and Ideas for Your Next Project',
       zh: '2026 流行配色趋势 — 直接可用的色板与搭配思路',

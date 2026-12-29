@@ -5,11 +5,13 @@ import { useI18n } from '@/i18n/context'
 
 export default function BlogPage() {
   const { lang, t } = useI18n()
+  // Newest first by date (stable: same-day posts keep data order), all languages.
+  const posts = [...BLOG_POSTS].sort((a, b) => b.date.localeCompare(a.date))
   return (
     <>
       <PageHeader title={t.blog.title} description={t.blog.description} />
       <ul className="grid gap-3 sm:grid-cols-2">
-        {BLOG_POSTS.map((post) => (
+        {posts.map((post) => (
           <li key={post.slug} className="flex">
             {/* 文章本体是 public/blog/ 下的静态 HTML，需要整页跳转，因此不用 SPA Link */}
             <a
